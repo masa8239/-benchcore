@@ -10,6 +10,22 @@ CSVの列は `index.html` の読み込み処理に合わせている:
 
 ---
 
+## 2026-11-29（日）
+
+**動きなし**（新しいデスクトップCPU・グラボの国内発売、発売日確定、店頭相場の10%以上の変動は見つからず）。スプレッドシートの変更提案なし。
+
+### メモ（スプレッドシート対象外）
+- Amazonブラックフライデー先行セール（〜11/29 23:59、本セールは 11/30 0:00〜12/7 23:59）で ASUS Dual GeForce RTX 5070 12GB GDDR7 OC Edition が **151,309円**（Amazonの参考価格 187,676円から約19%引き）。参考価格はAmazon表示の値で店頭相場との比較ではない＋期間限定なので価格列は更新しない。セール全体の記事はCPU・グラボの個別価格を載せていない
+  - 電撃オンライン (2026/11/28) https://dengekionline.com/article/202611/95362
+  - ニッチなPCゲーマー (2026/11/29) https://www.nichepcgamer.com/archives/post-134187.html
+- AKIBA PC Hotline! のグラボ記事は 11/28 の DLSS 5 レビュー（ホグワーツ・レガシー、RTX 5070で検証）が最新。新製品・価格の記事ではない https://akiba-pc.watch.impress.co.jp/docs/parts_review/showcase/2160024.html
+- Intel Razor Lake-AX のES品とされる写真リーク（オンパッケージメモリ最大128GB、11/27）とメモリ構成のうわさ（11/28）。デスクトップ向けかは不明で、うわさ段階 https://www.nichepcgamer.com/archives/post-134293.html ／ https://www.nichepcgamer.com/archives/post-134323.html
+- GIGABYTE製グラボ環境でゲームがカクつく不具合、原因は GIGABYTE Control Center と GeForce ドライバ（11/29、対処法あり） https://www.nichepcgamer.com/archives/post-134352.html
+- 確認できなかったもの: AKIBA PC Hotline! トップと PC Watch の記事一覧はこの環境から取得できず。週末のアキバ店頭特価（11/28〜29調査分）は未確認なので、明日以降の回で拾う
+- 次回の注目: 11/30 からの Amazon 本セール、12月前半の AKIBA PC Hotline!「CPU価格」記事（Ryzen 値上がりが続くか）
+
+---
+
 ## 2026-11-28（土）
 
 ### 1. CPU国内価格: Core Ultra 5 245K が初の3万円割れ、Ryzenは軒並み値上がり ★
