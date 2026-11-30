@@ -6,6 +6,7 @@ BENCHCOREは日本語のPCパーツ性能比較サイト。目的は**検索か�
 ## サイトの構成
 - `index.html` 1枚の静的サイト。GitHubの `main` に入るとVercelが自動で本番公開する
 - CPU/GPUのデータは、公開済みGoogleスプレッドシートのCSVをブラウザで読み込んでいる（`index.html` の `SHEET_BASE` / `SHEET_*_URL`）
+- パーツ別ページ（`/cpu/<slug>/`, `/gpu/<slug>/`, 一覧 `/cpu/` `/gpu/`）は Vercelのビルド時に `scripts/build-part-pages.mjs` がCSVから生成する。生成物はgitに入れない
 - 計測: Vercel Web Analytics（`/_vercel/insights/script.js`）＋ Google Search Console
 - 収益: アフィリエイトリンクとPC組み立てサービス
 
@@ -26,8 +27,9 @@ BENCHCOREは日本語のPCパーツ性能比較サイト。目的は**検索か�
 5. **記録する**: LOG.mdに数字・判定・今回の施策と予想を追記
 
 ## ロードマップ（上から順に）
-- [ ] 本番URLを確定し、`canonical`・`og:url`・`sitemap.xml` を追加、robots.txtにSitemap行を追加
-- [ ] パーツごとの静的ページを自動生成する（例: `/gpu/rtx-5070/`）。スプレッドシートCSVから生成するスクリプトとVercelのビルド設定を用意し、各ページにタイトル・description・構造化データ（Product）を入れる
+- [ ] 【不具合・最優先】`index.html` の初期化（`updateCompare()`）でデータが空のままエラーになり、以降の `loadSheetData()` が実行されずスプレッドシートが読み込まれない（2026-11-30発見。ランキング表・比較が空になる）
+- [ ] 本番URLを確定し、`canonical`・`og:url`・`sitemap.xml` を追加、robots.txtにSitemap行を追加（パーツページは Vercelの環境変数 `SITE_URL` に本番URLを入れれば canonical・og:url が出る）
+- [x] パーツごとの静的ページを自動生成する（例: `/gpu/rtx-5070/`）。スプレッドシートCSVから生成するスクリプトとVercelのビルド設定を用意し、各ページにタイトル・description・構造化データ（Product）を入れる → `scripts/build-part-pages.mjs`（2026-11-30）
 - [ ] 人気の組み合わせの比較ページを自動生成する（例: `/compare/rtx-5070-vs-rx-9070/`）。Search Consoleで表示が出ているクエリから優先して作る
 - [ ] ページ同士の内部リンク（関連パーツ、上位・下位モデル、比較ページへの導線）
 - [ ] 新製品の発売に合わせたページ追加（毎日の新製品チェックの結果を使う）
