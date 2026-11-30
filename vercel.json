@@ -1,0 +1,7 @@
+{
+  "buildCommand": "node scripts/build-part-pages.mjs",
+  "outputDirectory": ".",
+  "redirects": [
+    { "source": "/index.html.html", "destination": "/", "permanent": true }
+  ]
+}
