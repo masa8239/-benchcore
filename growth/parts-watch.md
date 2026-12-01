@@ -10,6 +10,26 @@ CSVの列は `index.html` の読み込み処理に合わせている:
 
 ---
 
+## 2026-12-01（火）
+
+**動きなし**（11/30〜12/1 に新しいデスクトップCPU・グラボの国内発売、発売日確定、店頭相場の10%以上の変動は見つからず）。スプレッドシートの変更提案なし。
+
+### メモ（スプレッドシート対象外）
+- Amazon BF本セール（11/30〜12/7）の価格を fpsjp で再確認（**2026/11/30 07:23時点**）。前回（11/29 07:23時点）からの動きは小さく、10%以上動いたCPU・グラボはなし。期間限定なので価格列は引き続き据え置き
+  - Ryzen 9 9900X 64,192円 → **68,746円**（+7.1%、セール幅が縮小）、Ryzen 7 9850X3D 71,724円 → 72,410円、Ryzen 5 9600X 35,376円 → 35,428円、Core Ultra 7 265K 46,453円 → 46,260円、Core Ultra 7 270K Plus 51,235円 → 50,621円（%はこちらで計算）
+  - 据え置き: Ryzen 9 9900X3D 89,889円、Ryzen 7 9800X3D 64,620円、Ryzen 7 9700X 44,820円、RTX 5060（MSI VENTUS 2X OC）79,800円
+  - 新たに掲載: Core Ultra 5 250KF Plus 32,929円（参考価格 41,930円）。前回あった Ryzen 9 9950X と Core Ultra 5 250K Plus は今回の一覧から外れていた
+  - 出典: EAA FPS News「【ブラックフライデー2026】Amazonでセール中のPCパーツ37品まとめ」(2026/11/30更新) https://fpsjp.net/archives/587758
+- GAZLOG の価格ティッカー（11/30）: RTX 5070 最安 148,500円（前日比 -1,300円）、RX 9070 XT 最安 148,000円（前日比 0.0%）。日次スナップショットで大きな動きなし https://gazlog.jp/
+- うわさ: Intel Razor Lake-S の P-Core 12コア版はキャッシュ120MB、8+16版は144MBのまま（GAZLOG 11/30）。発売時期・価格の話ではない https://gazlog.jp/entry/intel-razor-lake-s-12p-model-120mb-bllc/
+- 話題: 焼損した RTX 5090（ZOTAC）がメルカリで50万700円で取引（GAZLOG 12/1）。中古ジャンク品で国内相場の話ではない https://gazlog.jp/entry/junk-geforce-rtx-5090-sold-at-500k-yen/
+- 確認済みで新着なし: AKIBA PC Hotline! のPCパーツ一覧（12/1分はメモリ・ケース・冷却・SSDのみ、CPUカテゴリの最新は 9/9）、価格.com グラボ新製品ニュース（最新は 11/27 の ASUS DUAL-RTX5070-12G-EVO）、AKIBA PC Hotline!「相場調査」（最新CPU記事は 11/26 で記録済み）
+  - https://akiba-pc.watch.impress.co.jp/category/pcparts/ ／ https://news.kakaku.com/prdnews/cd=pc/ctcd=0550/ ／ https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/index.html
+- 11/30〜12/1 に話題になったデスクトップCPU・GPUのベンチマーク結果は見つからず
+- 確認できなかったもの: ニッチなPCゲーマーのトップ（取得できず）、PC Watch「本日みつけたお買い得品」の 11/30〜12/1 分。次回の注目: 12月前半の AKIBA PC Hotline!「CPU価格」記事、Amazon セール終盤（〜12/7）の価格
+
+---
+
 ## 2026-11-30（月）
 
 ### 1. Amazonブラックフライデーで Ryzen が店頭最安より1〜2割安い（一時的な値下がり）★
