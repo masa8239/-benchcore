@@ -10,6 +10,42 @@ CSVの列は `index.html` の読み込み処理に合わせている:
 
 ---
 
+## 2026-12-02（水）
+
+### 1. AMD が AM5 向け Ryzen 8000 の新モデル7製品を発表（国内の発売日・価格は未定）★
+- **何があった**: AMD が12月1日（現地時間）、Socket AM5 用の Ryzen 8000 シリーズ新モデル7製品の情報を公開。いずれも既存モデルよりブーストの最大クロックが100MHz低い（エルミタージュ秋葉原）。価格・一般販売開始日は未発表で、Tom's Hardware は「箱売り（リテール）で出るとみられる」としている。エルミタージュは「現時点で国内での発売日や価格はアナウンスされていない」
+- **仕様**（コア/スレッド・最大クロック・内蔵GPU・TDP はエルミタージュ、ベースクロックと NPU は Tom's Hardware の表から）:
+
+  | モデル | コア/スレッド | ベース/最大 | 内蔵GPU | TDP | NPU |
+  |---|---|---|---|---|---|
+  | Ryzen 7 8695G | 8/16 | 4.1/5.0GHz | Radeon 780M | 65W | 16 TOPS |
+  | Ryzen 7 8695F | 8/16 | 4.0/4.9GHz | なし | 65W | 16 TOPS |
+  | Ryzen 5 8595G | 6/12 | 4.2/4.9GHz | Radeon 760M | 65W | 16 TOPS |
+  | Ryzen 5 8495G | 6/12 | 3.4/4.9GHz | Radeon 740M | 65W | なし |
+  | Ryzen 5 8495GE | 6/12 | 3.3/4.9GHz | Radeon 740M | 35W | なし |
+  | Ryzen 5 8395F | 6/12 | 4.1/4.6GHz | なし | 65W | なし |
+  | Ryzen 3 8295GE | 4/8 | 3.4/4.8GHz | Radeon 740M | 35W | なし |
+
+  - 出典間の食い違い: Ryzen 5 8495GE の TDP（エルミタージュ 35W／Tom's Hardware の表 65W）。ほかの GE モデルが 35W なので 35W のほうが自然だが、AMD 公式の製品ページは今回見つけられず未確認
+  - キャッシュ容量はどちらの記事にも載っていない
+- **出典**:
+  - エルミタージュ秋葉原「AMD、Ryzen 8000シリーズの新モデル『Ryzen 7 8695G』など計7製品の情報公開」(2026/12/2) https://www.gdm.or.jp/pressrelease/2026/1202/662914
+  - Tom's Hardware「AMD launches new Ryzen 8000 APUs for the AM5 socket」(2026/12/1) https://www.tomshardware.com/pc-components/cpus/amd-launches-new-ryzen-8000-apus-for-the-am5-socket-ryzen-7-8695g-includes-eight-zen-4-cores-radeon-780m-igpu-and-npu
+  - 参考（本文は取得できず未確認）: TechPowerUp https://www.techpowerup.com/355393/amd-expands-ryzen-8000-with-ryzen-7-8695g-and-six-more-zen-4-skus
+- **スプレッドシート**: **今は追加しない**。PassMark スコアも国内価格もまだないので、行を入れてもサイトに表示されない（`score > 0` の行だけ読み込むため）。国内発売＋PassMark が出たら、上の表の値で CPUシートの行を作る（`ソケット` 列があれば `AM5`）
+- **サイト的な価値**: 「8695G」「8700G との違い」で検索が出るタイミングは国内発売日。今は発売待ち。既存の Ryzen 5 8500G／8600G は 11/28 の回で値上がりを記録しているので、新モデルの価格次第でコスパ順位が動く
+
+### その他（スプレッドシート対象外）
+- PowerColor「Radeon AI PRO R9700」（AI PRO R9700 32G-B、32GB GDDR6、ブロワーファン）が発売、店頭価格 **369,000円**。AI・ワークステーション向けで、GPU シートの 3DMark Time Spy の出典もないため追加提案なし（AKIBA PC Hotline! 12/2） https://akiba-pc.watch.impress.co.jp/docs/news/news/2161017.html
+- Intel が「Core Ultra シリーズ4」のカウントダウン動画を公式Xで公開（12/1 米国時間）。中身は「arriving soon」のみで、仕様・価格・発売日なし。PC Watch は例年どおり1月の CES で発表されると予想（PC Watch 12/2） https://pc.watch.impress.co.jp/docs/news/2161100.html
+- Intel が第14世代 Core（i9-14900〜i3-14100F、Intel Processor 300 の計10モデル）の付属クーラーを変更、新クーラー同梱品の出荷は 2027/1/22 から。価格の話はなし（エルミタージュ 12/2） https://www.gdm.or.jp/pressrelease/2026/1202/662924
+- GAZLOG の GPU 価格まとめ（**2026-12-01 集計**、国内最安）: RTX 5070 148,500円、RX 9070 XT 145,900円（11/30 のティッカー 148,000円から -1.4%、%はこちらで計算）、RTX 5080 319,800円、RTX 5070 Ti 234,800円、RTX 5060 Ti 16GB 143,980円、RTX 5060 79,800円、RX 9060 XT 16GB 95,800円、RX 9070 GRE 90,710円。30日変動はすべて ±8% 未満で、10%以上動いたものはなし https://gazlog.jp/entry/gpu-daily-charts/
+- 12/1〜12/2 に話題になったデスクトップCPU・GPUのベンチマーク結果は見つからず（ノート向け Zen 6「Medusa Point」の Geekbench リークはあり、デスクトップではないので対象外）
+- 確認済みで新着なし: 価格.com グラボ新製品ニュース（最新は 11/27 のまま）、PC Watch「本日みつけたお買い得品」12/2 分（RTX 5070 搭載ノートなど、単体パーツはなし） https://news.kakaku.com/prdnews/cd=pc/ctcd=0550/ ／ https://pc.watch.impress.co.jp/docs/news/todays_sales/2161070.html
+- 確認できなかったもの: AKIBA PC Hotline!「RyzenシリーズやDDR5メモリなどがお得！Amazonブラックフライデー」(12/1) の本文（取得できず） https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2160591.html 。Amazon 本セール中の Ryzen 価格は 12/1 の回の数値が最新。次回の注目: 12月前半の AKIBA PC Hotline!「CPU価格」記事、Ryzen 8000 新モデルの国内発売日
+
+---
+
 ## 2026-12-01（火）
 
 **動きなし**（11/30〜12/1 に新しいデスクトップCPU・グラボの国内発売、発売日確定、店頭相場の10%以上の変動は見つからず）。スプレッドシートの変更提案なし。
