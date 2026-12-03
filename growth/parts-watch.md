@@ -10,6 +10,24 @@ CSVの列は `index.html` の読み込み処理に合わせている:
 
 ---
 
+## 2026-12-03（木）
+
+**動きなし**（12/2〜12/3 にゲーム向けデスクトップCPU・グラボの国内発売、発売日確定、店頭相場の10%以上の変動は見つからず）。スプレッドシートの変更提案なし。
+
+### メモ（スプレッドシート対象外）
+- 前回の宿題: Ryzen 5 8495GE の TDP は **35W** で確定扱いでOK。StorageReview（12/2）の表も 35W で、エルミタージュと一致（Tom's Hardware の 65W が誤り）。同記事によると AMD は製品ページを追加しただけで正式発表はしておらず、価格・発売日は未公開。法人向けの Ryzen 7 PRO 8695G（65W）も同時に追加されていた。キャッシュ容量はここにも載っていない https://www.storagereview.com/news/amd-ryzen-8000-desktop-processors-8695g-8595g-am5?amp=
+- ワークステーション向けグラボの国内発売が2件（AI・業務用で 3DMark の出典もないので GPU シートには追加しない）
+  - ASUS「UGen Intel Arc Pro B70」（32GB GDDR6 ECC、Xeコア32基）が **12/4 発売**、市場想定売価 **354,800円**（エルミタージュ 12/3） https://www.gdm.or.jp/pressrelease/2026/1203/663041
+  - ASRock「Intel Arc Pro B65 Creator 32GB」がアキバに入荷、店頭価格 **289,800円**（AKIBA PC Hotline! 12/3。価格.com では 11/27 発売で記録済み） https://akiba-pc.watch.impress.co.jp/docs/news/news/2161394.html
+- Intel の CES 2027 基調講演は **日本時間 1/6（水）朝8時〜**（Intel が 11/30 に案内）。「Core Ultra シリーズ4」（Nova Lake-S とみられる）が披露される見込み。店頭発売かレビュー解禁は2月下旬という予想は GAZLOG の推測で、公式ではない（GAZLOG 12/2） https://gazlog.jp/entry/intel-nova-lake-s-teaser/
+- うわさ: TSMC が GeForce RTX 50／Radeon RX 9000 の GPU 製造価格を2027年1〜3月から10〜15%上げるとの報道（博板堂・工商時報、どちらも未確認）。店頭への反映は3〜4月ごろで、記事の試算では RTX 5070 の平均価格が約15.9万円→約17.5〜18.2万円。試算は記事筆者によるもので実際の値上がりではない（GAZLOG 12/2） https://gazlog.jp/entry/geforce-radeon-price-up-by-tsmc/
+- うわさ: GeForce RTX 60（Rubin）の発売日程が決まり始め、2028年登場か（GAZLOG 12/2、The FPS Review 12/2） https://gazlog.jp/entry/geforce-rtx-6000-with-4-gpu/ ／ https://thefpsreview.com/2026/12/02/its-rumored-that-nvidias-consumer-rubin-gpus-aka-rtx-60-series-now-have-schedules-and-we-should-be-optimistic-about-a-2028-release
+- GAZLOG の価格ティッカー（12/2表示）: RTX 5070 最安 149,980円（12/1 の 148,500円から +1.0%）、RX 9070 XT 最安 145,900円（前日比 0.0%）。大きな動きなし https://gazlog.jp/
+- 12/2〜12/3 に話題になったデスクトップCPU・GPUのベンチマーク結果は見つからず。4Gamer ハードウェアの 12/2〜3 分も GeForce 621.47 ドライバの記事のみ https://www.4gamer.net/hardware/
+- 確認できなかったもの: AKIBA PC Hotline! のPCパーツ一覧・「相場調査」一覧、価格.com グラボ新製品ニュース、GAZLOG の GPU 価格まとめ（いずれも今回はこの環境から取得できず）。12月前半の「CPU価格」記事が出ているかは未確認。次回の注目: 12月前半の AKIBA PC Hotline!「CPU価格」記事、Ryzen 8000 新モデルの国内発売日、Amazon セール終盤（〜12/7）
+
+---
+
 ## 2026-12-02（水）
 
 ### 1. AMD が AM5 向け Ryzen 8000 の新モデル7製品を発表（国内の発売日・価格は未定）★
