@@ -10,6 +10,23 @@ CSVの列は `index.html` の読み込み処理に合わせている:
 
 ---
 
+## 2026-12-04（金）
+
+**動きなし**（12/3〜12/4 にゲーム向けデスクトップCPU・グラボの国内発売、発売日確定、人気モデルの店頭相場の10%以上の値下がりは見つからず）。スプレッドシートの変更提案なし。
+
+### メモ（スプレッドシート対象外）
+- RTX 5090 の国内最安が **1,219,000円**（GAZLOG の GPU 価格まとめ、**2026-12-02 集計**、在庫ありの最安）。30日変動は **+11.04%** で、このまとめで10%以上動いたのは 5090 だけ。11/9 のドスパラ最安 1,098,000円（AUTOMATON、11/27 の回に記録）と比べても +11.0%（%はこちらで計算）。値上がりで、しかも120万円台のフラッグシップなので通知はしない。シートの RTX 5090 の価格列を直すかはらすく判断（3DMark Time Spy の出典を今回は取っていないので、行まるごとの CSV は書かない） https://gazlog.jp/entry/gpu-daily-charts/
+  - 同じまとめのほかのモデル（12/2 集計）: RTX 5080 319,800円、RTX 5070 Ti 234,800円、RTX 5070 149,980円（30日 -4.35%）、RTX 5060 Ti 16GB 143,980円、RTX 5060 Ti 8GB 94,780円、RTX 5060 79,800円、RTX 5050 59,800円、RX 9070 XT 145,900円、RX 9070 125,800円、RX 9070 GRE 90,710円、RX 9060 XT 16GB 95,800円（+6.68%）、RX 9060 XT 8GB 74,800円（-5.53%）。Arc B580 は在庫ありの価格が取れず（直近記録 78,012円、11/21）
+- うわさ: Nova Lake-S の 52 コア版は「Core Ultra 9 4990X BFC」（P16+E32+LP-E4）、44 コア版は「4980X BFC」（P16+E24+LP-E4）。4990X BFC の登場は2027年5月末〜9月、28コア版の 4970K BFC は2027年1月下旬〜3月の予定とされる。元はリーカー OneRaichu 氏の X 投稿で、Intel の公式発表ではない。価格の話はなし（GAZLOG 12/3、ニッチなPCゲーマー 12/3） https://gazlog.jp/entry/intel-novalake-bfc-dual-chip-lineup/ ／ https://www.nichepcgamer.com/archives/post-134484.html
+- うわさ: Zen 6 デスクトップ「Olympic Ridge」のファームウェアから、CCD ごとの個別OCやコア単位のクロック下限などの機能が見つかったとの話（HYDRA 開発者の解析、Tom's Hardware 12/2）。発売時期・性能の数値はなし https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits
+- アキバ店頭（AKIBA PC Hotline!「アキバお買い得価格情報（速報版）」12/4 公開、12/3 調査）: 単体CPU・グラボの特価は載っておらず、完成品PCと中古ノートのみ。MSI が指定の RTX 5070 Ti／5070／5060 Ti／5060 購入で先着200名に Steam ウォレット 10,000円分のキャンペーン（12/1〜12/31）。値下げではないので価格列は触らない https://akiba-pc.watch.impress.co.jp/docs/sale/2161797.html
+- PC Watch「本日みつけたお買い得品」に「VRAM 16GBのRadeon RX 9060 XTビデオカードが約4万7千円引き」（12/3）。本文が取得できず、製品・実売価格・何からの値引きかが未確認なので数字は使わない https://pc.watch.impress.co.jp/docs/news/todays_sales/2161430.html
+- メモリ高騰の特集（PC Watch 12/4）: DDR5 48GB×2 が2025年夏の8倍超で31万円。CPU・グラボ単体の価格の話はなし https://pc.watch.impress.co.jp/docs/topic/feature/2161822.html
+- 12/3〜12/4 に話題になったデスクトップCPU・GPUのベンチマーク結果は見つからず（4Gamer ハードウェアの 12/3 分にもCPU・グラボの記事なし） https://www.4gamer.net/indextop/hw_news.html
+- 確認できなかったもの: エルミタージュ秋葉原のニュース一覧・CPU タグ一覧（取得できず）、AKIBA PC Hotline! のニュース一覧（取得できず）、価格.com グラボ新製品ニュース。12月前半の AKIBA PC Hotline!「CPU価格」記事は検索ではまだ見つからず。Ryzen 8000 新モデル（8695G など）の国内発売日の情報もまだなし。次回の注目: 12月前半の「CPU価格」記事、Ryzen 8000 新モデルの国内発売、Amazon セール終盤（〜12/7）
+
+---
+
 ## 2026-12-03（木）
 
 **動きなし**（12/2〜12/3 にゲーム向けデスクトップCPU・グラボの国内発売、発売日確定、店頭相場の10%以上の変動は見つからず）。スプレッドシートの変更提案なし。
