@@ -10,6 +10,21 @@ CSVの列は `index.html` の読み込み処理に合わせている:
 
 ---
 
+## 2026-12-05（土）
+
+**動きなし**（12/4〜12/5 にゲーム向けデスクトップCPU・グラボの国内発売、発売日確定、人気モデルの店頭相場の10%以上の値下がりは見つからず）。スプレッドシートの変更提案なし。
+
+### メモ（スプレッドシート対象外）
+- RTX 5090 のアキバ店頭: ドスパラ秋葉原本店が Palit「GeForce RTX 5090 GameRock」を再入荷、価格は **118万円**（以前の「100万円切り」から値上がり）。在庫ありの多くは **約150万円前後**で、複数店が価格表から RTX 5090 のカテゴリーを外している。TSUKUMO eX. は再入荷の見通し立たずとのこと（ITmedia PC USER「アキバ速報」12/5）。12/2 集計の GAZLOG 最安 1,219,000円（12/4 の回）より 118万円は約3%安いだけで（%はこちらで計算）、値下がりの流れではないので通知しない。価格列を直すかはらすく判断 https://www.itmedia.co.jp/pcuser/articles/2612/05/news006_2.html
+  - 同記事: ASUS「UGen Intel Arc Pro B70」（12/3 の回で記録済み）の店頭価格は **35万5000円弱**。Ryzen 5 5500F はボックス版 **約1.7万円**（11/27 発売、既出） https://www.itmedia.co.jp/pcuser/articles/2612/05/news006.html
+- Intel がワークステーション向け「Arc Pro B65 Super」を発表（12/3 現地時間）。Xe² コア20基、32GB GDDR6（最大608GB/s）、最大2.75GHz、TBP 260W。価格・国内発売時期は未定。業務・AI向けで 3DMark の出典もないので GPU シートには追加しない（エルミタージュ 12/4） https://www.gdm.or.jp/pressrelease/2026/1204/663285
+- うわさ: 「Raptor Lake Next」は Nova Lake デスクトップと同じイベントで登場し、どちらも CES では発売しないとの話（リーカー Jaykihn 氏の X 投稿、Club386 12/3）。Raptor Lake Next は DDR4／DDR5 両対応、8P+12E で 65W のモデルなどがあるとされる。Intel の公式発表ではない。2月にプレス向けの Nova Lake イベントがあるといううわさとも整合 https://www.club386.com/intel-raptor-lake-next-launches-with-nova-lake/ ／ https://x.com/jaykihn0/status/2128514908115411017
+- 4Gamer ハードウェアの 12/4 分は「GPD WIN Mini Ultra」（Arc G3 Extreme 搭載の携帯ゲームPC、税込31万8000円、2027/2/5 発売予定）のみで、CPU・グラボ単体の記事やベンチマークはなし https://www.4gamer.net/games/409/G040961/20261204039/
+- 12/4〜12/5 に話題になったデスクトップCPU・GPUのベンチマーク結果は見つからず
+- 確認できなかったもの: エルミタージュの「【12月4日取材分】CPU価格表」（12/5 更新、本文が取得できず） https://www.gdm.or.jp/price/cpu/ 、GAZLOG の GPU 価格まとめ（今回は取得できず）、VideoCardz の Raptor Lake Next 記事本文。Ryzen 8000 新モデル（8695G など）の国内発売日はまだ見つからず。次回の注目: エルミタージュ CPU 価格表の中身、12月前半の AKIBA PC Hotline!「CPU価格」記事、Ryzen 8000 新モデルの国内発売、Amazon セール終盤（〜12/7）
+
+---
+
 ## 2026-12-04（金）
 
 **動きなし**（12/3〜12/4 にゲーム向けデスクトップCPU・グラボの国内発売、発売日確定、人気モデルの店頭相場の10%以上の値下がりは見つからず）。スプレッドシートの変更提案なし。
