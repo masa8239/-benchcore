@@ -10,6 +10,28 @@ CSVの列は `index.html` の読み込み処理に合わせている:
 
 ---
 
+## 2026-12-08（火）
+
+**Intel Arc B580 の国内最安が下がった**（新製品の国内発売・発売日確定はなし）。
+
+### Intel Arc B580 12GB：最安が 6万円台に
+- 何があったか: GAZLOG の GPU 価格まとめ（**2026-12-06 集計**、在庫ありの最安）で Arc B580 は **66,480円**、30日変動 **-14.78%**。12/2 集計では在庫ありの価格が取れず、直近記録は 78,012円（11/21）だった（12/4 の回）。このまとめで10%以上の値下がりは B580 だけ https://gazlog.jp/entry/gpu-daily-charts/
+- 価格.com の ASRock「Intel Arc B580 Challenger 12GB OC」は **12/5 に最安 59,980円**（前日比 -25,360円）。1店の出品価格の可能性があり、いつまで続くかは不明 https://kakaku.com/item/K0001665848/pricehistory/
+- 背景: 11/2 時点で約49,800円→72,763円に値上がりし、在庫も減っていた（B580 生産終了のうわさは X の leaker 発で、公式ではない。GAZLOG 11/4） https://gazlog.jp/entry/intel-arc-b580-might-be-going-to-arc-pro/
+- サイトへの反映: GPU シートに Arc B580 の行があれば、`価格(円)` を **66,480**（GAZLOG 12/6 在庫あり最安）に直す候補。行がない場合、3DMark Time Spy の出典を今回は取っていないので行まるごとの CSV は書かない（スコア空だと表示されないため）。セール的な一時値下げの可能性もあるので、数日様子を見てからでもOK
+
+### メモ（スプレッドシート対象外）
+- 同じ GAZLOG まとめ（12/6 集計）のほかのモデル: RTX 5090 1,198,000円（30日 +9.13%）、RTX 5080 309,800円（-6.63%）、RTX 5070 Ti 235,800円、RTX 5070 149,980円、RTX 5060 Ti 16GB 139,980円（**+16.67%、値上がり**）、RTX 5060 Ti 8GB 93,800円、RTX 5060 74,980円（-9.66%）、RTX 5050 64,045円、RX 9070 XT 145,800円、RX 9070 125,800円、RX 9070 GRE 93,800円、RX 9060 XT 16GB 95,000円、RX 9060 XT 8GB 74,800円。12/2 集計比で RTX 5060 は 79,800円→74,980円（-6.0%、%はこちらで計算）で10%未満 https://gazlog.jp/entry/gpu-daily-charts/
+- アキバの様子（ITmedia PC USER「アキバPickUp！」12/7）: ハイエンドGPUは街全体で品薄、RTX 5070 Ti 以上の単品が払底している店もある。ハイエンドGPUは PC 一式で買われることがほとんど（TSUKUMO eX.）。TSUKUMO eX. は RTX 5090 に 1300W 電源をオマケで付ける施策。個別の円価格は本文になし https://www.itmedia.co.jp/pcuser/articles/2612/07/news068.html
+- うわさ: Raptor Lake Next の製品名は「Core 7 2700」（8P+12E、65W、最大5.5GHz）、「Core 5 2650K」（8P+8E、125W、最大5.4GHz）、「Core 5 2400／2400F」（6P+4E、65W）など4桁名で、Ultra なし・DDR4 対応。リーカー Jaykihn 氏の情報で Intel の公式発表ではない。発売は2027年見込み、価格の話はなし（ニッチなPCゲーマー 12/7） https://www.nichepcgamer.com/archives/post-134642.html
+- Ryzen 8000 新モデル（8695G など7製品）の国内発売日・価格はまだ未発表のまま（検索で見つかるのは 12/2 時点の記事のみ） https://gaming-st.com/cpu/ryzen-7-8695g-specs-japan-release/
+- 価格.com のグラボ新着（発売日順）は 12/4 発売の ASUS「UGEN-ARC-PRO-B70-32G」（記録済み）が最新で、12/5 以降の新製品なし https://kakaku.com/pc/videocard/itemlist.aspx?pdf_so=d2
+- AKIBA PC Hotline!「CPU価格」は 11/26 の「11月後半」（11/14〜21 調査）が最新で、12月前半分はまだ見つからず https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2158919.html
+- 12/7〜12/8 に話題になったデスクトップCPU・GPUのベンチマーク結果は見つからず
+- 確認できなかったもの: GAZLOG トップ、PC Watch のバックナンバー（今回は取得の許可が出ず）、エルミタージュの特価品情報（取得失敗）、BENCHCORE の公開スプレッドシート CSV（この環境から読めず、B580 の行があるかは未確認）。次回の注目: B580 の価格が続くか、12月前半の「CPU価格」記事、Ryzen 8000 新モデルの国内発売
+
+---
+
 ## 2026-12-07（月）
 
 **動きなし**（12/5〜12/7 にゲーム向けデスクトップCPU・グラボの国内発売、発売日確定、人気モデルの店頭相場の10%以上の値下がりは見つからず。12/6 の回は記録なし、今回まとめて確認）。スプレッドシートの変更提案なし。
