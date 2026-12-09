@@ -1,0 +1,337 @@
+# BENCHCORE 新製品・価格ウォッチ
+
+CPU・GPUの新製品と国内価格の動きを毎日チェックした記録。新しい日付を上に追記する。
+スプレッドシートは本番サイトに直接反映されるため、ここには「追加・更新すべき行の提案」だけを書く。反映するかどうかはらすくが判断する。
+
+CSVの列は `index.html` の読み込み処理に合わせている:
+- CPUシート: `CPU名,PassMarkスコア,コア数,スレッド数,TDP,クロック,キャッシュ,価格(円),コスパ指数`（後半の読み込み処理は `ソケット` 列も参照するので、シートに列があれば埋める）
+- GPUシート: `GPU名,3DMark Time Spy,TDP,VRAM,帯域幅,コスパ,価格(円)`
+- スコア列が空だとサイトに表示されない（`score > 0` の行だけ読み込むため）。出典のないスコアは書かない
+
+---
+
+## 2026-12-09（水）
+
+**新製品の国内発売・発売日確定はなし**。価格は RTX 5090 が値上がり、昨日の Arc B580 の値下がりは「在庫ありが確認できない」状態に戻った。
+
+### Intel Arc B580 12GB：昨日の 66,480円は続いていない可能性
+- 何があったか: GAZLOG の GPU 価格まとめ（**2026-12-08 集計**）で Arc B580 は在庫ありの価格が「未確認（判定保留）」。12/6 集計の 66,480円（昨日の回）の在庫は売り切れた可能性がある https://gazlog.jp/entry/gpu-daily-charts/
+- サイトへの反映: 昨日の「`価格(円)` を 66,480 に直す候補」は**いったん保留がおすすめ**。在庫ありの価格がまた取れるまで据え置き
+- 価格.com の B580 価格履歴は今回取得できず（取得の許可が出なかった）
+
+### メモ（スプレッドシート対象外）
+- 同じ GAZLOG まとめ（12/8 集計、在庫ありの最安と30日変動）: RTX 5090 **1,298,000円（+18.24%、値上がり）**、RTX 5080 319,800円（-3.62%）、RTX 5070 Ti 235,800円（+0.43%）、RTX 5070 149,980円（-1.87%）、RTX 5060 Ti 16GB 139,980円（+8.9%）、RTX 5060 Ti 8GB 93,800円（-2.07%）、RTX 5060 78,800円（-5.58%）、RTX 5050 64,045円（-5.77%）、RX 9070 XT 145,800円（-1.49%）、RX 9070 125,800円（0%）、RX 9070 GRE 93,800円（-1.05%）、RX 9060 XT 16GB 96,800円（0%）、RX 9060 XT 8GB 74,800円（**+12.93%**） https://gazlog.jp/entry/gpu-daily-charts/
+  - 12/6 集計（昨日の回）比（%はこちらで計算）: RTX 5090 1,198,000円→1,298,000円（**+8.3%**）、RTX 5060 74,980円→78,800円（+5.1%）、RTX 5080 309,800円→319,800円（+3.2%）、RX 9060 XT 16GB 95,000円→96,800円（+1.9%）。ほかは変化なしか1%未満
+  - RX 9060 XT 8GB の +12.93% は30日前の基準が安かったためで、価格は 12/2・12/6 と同じ 74,800円のまま。直近の値上がりではない
+  - どれも値上がり方向なので価格列の変更提案はなし（RTX 5090 は品薄で上下が激しいので、直すかはらすく判断）
+- 中国の卸価格: RTX 5000 シリーズの卸価格は 11/30 に下げ止まり、12/7 時点も据え置き（RTX 5070 約6,750〜7,000元、RTX 5060 Ti 16GB 約5,500〜5,800元、RTX 5060 Ti 8GB 約3,750〜3,850元、RTX 5060 約3,250〜3,400元、いずれも変動0%）。中国サプライチェーンの情報筋ベース（ニッチなPCゲーマー 12/8） https://www.nichepcgamer.com/archives/post-134648.html
+- 見通し（報道ベース、確定情報ではない）: TSMC の GPU 製造価格が 2027年1〜3月から10〜15%上がる見通しで、国内店頭への反映は3〜4月ごろとの予想（GAZLOG 12/2、博板堂・工商時報の報道） https://gazlog.jp/entry/geforce-radeon-price-up-by-tsmc/
+- ベンチマーク（リーク）: Nova Lake-S の「Core Ultra 9 4950K」とされる CPU が Geekbench に登場。Geekbench 5.2.2 でシングル 2,643／マルチ 28,588（Notebookcheck のデータベース比で Core Ultra 9 285K よりシングル約10%・マルチ約9%高い、Ryzen 9 9950X より3%・19%高い）。28コア、ベース3.4GHz、L3 36MB、Nova Lake-S のリファレンスマザー。発売前のチップで古い Geekbench なので参考程度（Notebookcheck 12/9）。PassMark ではないので CPU シートには使えない https://www.notebookcheck.net/Intel-Core-Ultra-9-4950K-Nova-Lake-proceshows-up-on-Geekbench-with-promising-CPU-performance.1472057.0.html
+- Intel 公式: CES 2027 の基調講演は日本時間 **1月6日 8:00** から配信、「Core Ultra Series 4」を「まもなく登場」と予告。発売・レビュー解禁は2月下旬といううわさ（GAZLOG 12/2） https://gazlog.jp/entry/intel-nova-lake-s-teaser/
+- 価格.com のグラボ新着（発売日順）・新製品ニュースは 12/3 発売の ASUS「UGEN-ARC-PRO-B70-32G」（記録済み）が最新のまま https://kakaku.com/pc/videocard/itemlist.aspx?pdf_so=d2 ／ https://news.kakaku.com/prdnews/cd=pc/ctcd=0550/
+- ITmedia PC USER の古田雄介さんの記事は 12/7「アキバPickUp！」（記録済み）が最新 https://www.itmedia.co.jp/author/137251/
+- Ryzen 8000 新モデル（8695G など）の国内発売日・価格はまだ見つからず
+- 確認できなかったもの: エルミタージュ（プレスリリース一覧・特価品・CPU価格表、いずれも取得失敗）、AKIBA PC Hotline! のカテゴリ一覧（古いキャッシュしか取れず）、価格.com の B580 価格履歴、ITmedia 自作カテゴリ。次回の注目: B580 の在庫ありが戻るか、RTX 5090 の値上がりが続くか、12月前半の「CPU価格」記事
+
+---
+
+## 2026-12-08（火）
+
+**Intel Arc B580 の国内最安が下がった**（新製品の国内発売・発売日確定はなし）。
+
+### Intel Arc B580 12GB：最安が 6万円台に
+- 何があったか: GAZLOG の GPU 価格まとめ（**2026-12-06 集計**、在庫ありの最安）で Arc B580 は **66,480円**、30日変動 **-14.78%**。12/2 集計では在庫ありの価格が取れず、直近記録は 78,012円（11/21）だった（12/4 の回）。このまとめで10%以上の値下がりは B580 だけ https://gazlog.jp/entry/gpu-daily-charts/
+- 価格.com の ASRock「Intel Arc B580 Challenger 12GB OC」は **12/5 に最安 59,980円**（前日比 -25,360円）。1店の出品価格の可能性があり、いつまで続くかは不明 https://kakaku.com/item/K0001665848/pricehistory/
+- 背景: 11/2 時点で約49,800円→72,763円に値上がりし、在庫も減っていた（B580 生産終了のうわさは X の leaker 発で、公式ではない。GAZLOG 11/4） https://gazlog.jp/entry/intel-arc-b580-might-be-going-to-arc-pro/
+- サイトへの反映: GPU シートに Arc B580 の行があれば、`価格(円)` を **66,480**（GAZLOG 12/6 在庫あり最安）に直す候補。行がない場合、3DMark Time Spy の出典を今回は取っていないので行まるごとの CSV は書かない（スコア空だと表示されないため）。セール的な一時値下げの可能性もあるので、数日様子を見てからでもOK
+
+### メモ（スプレッドシート対象外）
+- 同じ GAZLOG まとめ（12/6 集計）のほかのモデル: RTX 5090 1,198,000円（30日 +9.13%）、RTX 5080 309,800円（-6.63%）、RTX 5070 Ti 235,800円、RTX 5070 149,980円、RTX 5060 Ti 16GB 139,980円（**+16.67%、値上がり**）、RTX 5060 Ti 8GB 93,800円、RTX 5060 74,980円（-9.66%）、RTX 5050 64,045円、RX 9070 XT 145,800円、RX 9070 125,800円、RX 9070 GRE 93,800円、RX 9060 XT 16GB 95,000円、RX 9060 XT 8GB 74,800円。12/2 集計比で RTX 5060 は 79,800円→74,980円（-6.0%、%はこちらで計算）で10%未満 https://gazlog.jp/entry/gpu-daily-charts/
+- アキバの様子（ITmedia PC USER「アキバPickUp！」12/7）: ハイエンドGPUは街全体で品薄、RTX 5070 Ti 以上の単品が払底している店もある。ハイエンドGPUは PC 一式で買われることがほとんど（TSUKUMO eX.）。TSUKUMO eX. は RTX 5090 に 1300W 電源をオマケで付ける施策。個別の円価格は本文になし https://www.itmedia.co.jp/pcuser/articles/2612/07/news068.html
+- うわさ: Raptor Lake Next の製品名は「Core 7 2700」（8P+12E、65W、最大5.5GHz）、「Core 5 2650K」（8P+8E、125W、最大5.4GHz）、「Core 5 2400／2400F」（6P+4E、65W）など4桁名で、Ultra なし・DDR4 対応。リーカー Jaykihn 氏の情報で Intel の公式発表ではない。発売は2027年見込み、価格の話はなし（ニッチなPCゲーマー 12/7） https://www.nichepcgamer.com/archives/post-134642.html
+- Ryzen 8000 新モデル（8695G など7製品）の国内発売日・価格はまだ未発表のまま（検索で見つかるのは 12/2 時点の記事のみ） https://gaming-st.com/cpu/ryzen-7-8695g-specs-japan-release/
+- 価格.com のグラボ新着（発売日順）は 12/4 発売の ASUS「UGEN-ARC-PRO-B70-32G」（記録済み）が最新で、12/5 以降の新製品なし https://kakaku.com/pc/videocard/itemlist.aspx?pdf_so=d2
+- AKIBA PC Hotline!「CPU価格」は 11/26 の「11月後半」（11/14〜21 調査）が最新で、12月前半分はまだ見つからず https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2158919.html
+- 12/7〜12/8 に話題になったデスクトップCPU・GPUのベンチマーク結果は見つからず
+- 確認できなかったもの: GAZLOG トップ、PC Watch のバックナンバー（今回は取得の許可が出ず）、エルミタージュの特価品情報（取得失敗）、BENCHCORE の公開スプレッドシート CSV（この環境から読めず、B580 の行があるかは未確認）。次回の注目: B580 の価格が続くか、12月前半の「CPU価格」記事、Ryzen 8000 新モデルの国内発売
+
+---
+
+## 2026-12-07（月）
+
+**動きなし**（12/5〜12/7 にゲーム向けデスクトップCPU・グラボの国内発売、発売日確定、人気モデルの店頭相場の10%以上の値下がりは見つからず。12/6 の回は記録なし、今回まとめて確認）。スプレッドシートの変更提案なし。
+
+### メモ（スプレッドシート対象外）
+- うわさ: Intel「Core Ultra シリーズ4」（Nova Lake）のロゴとされる画像が Weibo（笔电情报站）に投稿。「Core Ultra X9／X7／X5」と、Ultra なしの「Core 9／7／5」の2種類。本物かは不明で、仕様・価格・発売日の話はなし。Intel は CES 2027（1月）で Nova Lake を発表予定（ニッチなPCゲーマー 12/6） https://www.nichepcgamer.com/archives/post-134617.html
+- Amazon ブラックフライデー本セールは **12/7（月）23:59 まで**。RTX 5060 などが対象と書かれているが、記事に価格は載っていない（ニッチなPCゲーマー 12/6）。期間限定なので価格列は引き続き据え置き https://www.nichepcgamer.com/archives/post-134189.html
+- 参考（個人運営の価格トラッカー、中央値ベース）: ガデログの GPU 価格まとめ（**2026-12-07 時点**）で新品の最安は RTX 5060 82,800円、RTX 5060 Ti 8GB 94,780円、RTX 5060 Ti 16GB 148,000円、RTX 5070 154,800円、RTX 5050 60,349円、RX 9060 XT 16GB 91,316円。新品中央値の週間変動（11/30→12/7）はすべて10%未満で、最大は RX 9060 XT 16GB の **+9.5%**（133,030円→145,660円、値上がり） https://pc.gadelog.com/price/gpu/
+  - 12/4 の回の GAZLOG（12/2 集計）より RTX 5070 最安は 149,980円→154,800円、RTX 5060 は 79,800円→82,800円と少し高い（出典が違うので単純比較はできない）
+- PC Watch の 12/5〜12/7 の記事に CPU・グラボ単体の新製品・価格記事はなし（M5 Ultra 搭載 Mac Studio のレビュー、AWS Trainium のコラムなど） https://pc.watch.impress.co.jp/backno/top/index.html
+- ITmedia PC USER 自作カテゴリの新着は 12/5 の「アキバ速報」（12/5 の回で記録済み）が最新 https://www.itmedia.co.jp/pcuser/subtop/diy/index.html
+- Ryzen 8000 新モデル（8695G など）の国内発売日・価格はまだ出ていない（検索で見つかるのは 12/2 前後の発表記事のみ）
+- 12/5〜12/7 に話題になったデスクトップCPU・GPUのベンチマーク結果は見つからず
+- 確認できなかったもの: GAZLOG のトップと GPU 価格まとめ、4Gamer ハードウェアのニュース一覧、エルミタージュの CPU 価格表（いずれも今回は取得できず）。エルミタージュのトップと価格.com グラボ新製品ニュースは古いキャッシュしか取れず。次回の注目: 12月前半の AKIBA PC Hotline!「CPU価格」記事、Ryzen 8000 新モデルの国内発売、Amazon セール終了後の価格戻り
+
+---
+
+## 2026-12-05（土）
+
+**動きなし**（12/4〜12/5 にゲーム向けデスクトップCPU・グラボの国内発売、発売日確定、人気モデルの店頭相場の10%以上の値下がりは見つからず）。スプレッドシートの変更提案なし。
+
+### メモ（スプレッドシート対象外）
+- RTX 5090 のアキバ店頭: ドスパラ秋葉原本店が Palit「GeForce RTX 5090 GameRock」を再入荷、価格は **118万円**（以前の「100万円切り」から値上がり）。在庫ありの多くは **約150万円前後**で、複数店が価格表から RTX 5090 のカテゴリーを外している。TSUKUMO eX. は再入荷の見通し立たずとのこと（ITmedia PC USER「アキバ速報」12/5）。12/2 集計の GAZLOG 最安 1,219,000円（12/4 の回）より 118万円は約3%安いだけで（%はこちらで計算）、値下がりの流れではないので通知しない。価格列を直すかはらすく判断 https://www.itmedia.co.jp/pcuser/articles/2612/05/news006_2.html
+  - 同記事: ASUS「UGen Intel Arc Pro B70」（12/3 の回で記録済み）の店頭価格は **35万5000円弱**。Ryzen 5 5500F はボックス版 **約1.7万円**（11/27 発売、既出） https://www.itmedia.co.jp/pcuser/articles/2612/05/news006.html
+- Intel がワークステーション向け「Arc Pro B65 Super」を発表（12/3 現地時間）。Xe² コア20基、32GB GDDR6（最大608GB/s）、最大2.75GHz、TBP 260W。価格・国内発売時期は未定。業務・AI向けで 3DMark の出典もないので GPU シートには追加しない（エルミタージュ 12/4） https://www.gdm.or.jp/pressrelease/2026/1204/663285
+- うわさ: 「Raptor Lake Next」は Nova Lake デスクトップと同じイベントで登場し、どちらも CES では発売しないとの話（リーカー Jaykihn 氏の X 投稿、Club386 12/3）。Raptor Lake Next は DDR4／DDR5 両対応、8P+12E で 65W のモデルなどがあるとされる。Intel の公式発表ではない。2月にプレス向けの Nova Lake イベントがあるといううわさとも整合 https://www.club386.com/intel-raptor-lake-next-launches-with-nova-lake/ ／ https://x.com/jaykihn0/status/2128514908115411017
+- 4Gamer ハードウェアの 12/4 分は「GPD WIN Mini Ultra」（Arc G3 Extreme 搭載の携帯ゲームPC、税込31万8000円、2027/2/5 発売予定）のみで、CPU・グラボ単体の記事やベンチマークはなし https://www.4gamer.net/games/409/G040961/20261204039/
+- 12/4〜12/5 に話題になったデスクトップCPU・GPUのベンチマーク結果は見つからず
+- 確認できなかったもの: エルミタージュの「【12月4日取材分】CPU価格表」（12/5 更新、本文が取得できず） https://www.gdm.or.jp/price/cpu/ 、GAZLOG の GPU 価格まとめ（今回は取得できず）、VideoCardz の Raptor Lake Next 記事本文。Ryzen 8000 新モデル（8695G など）の国内発売日はまだ見つからず。次回の注目: エルミタージュ CPU 価格表の中身、12月前半の AKIBA PC Hotline!「CPU価格」記事、Ryzen 8000 新モデルの国内発売、Amazon セール終盤（〜12/7）
+
+---
+
+## 2026-12-04（金）
+
+**動きなし**（12/3〜12/4 にゲーム向けデスクトップCPU・グラボの国内発売、発売日確定、人気モデルの店頭相場の10%以上の値下がりは見つからず）。スプレッドシートの変更提案なし。
+
+### メモ（スプレッドシート対象外）
+- RTX 5090 の国内最安が **1,219,000円**（GAZLOG の GPU 価格まとめ、**2026-12-02 集計**、在庫ありの最安）。30日変動は **+11.04%** で、このまとめで10%以上動いたのは 5090 だけ。11/9 のドスパラ最安 1,098,000円（AUTOMATON、11/27 の回に記録）と比べても +11.0%（%はこちらで計算）。値上がりで、しかも120万円台のフラッグシップなので通知はしない。シートの RTX 5090 の価格列を直すかはらすく判断（3DMark Time Spy の出典を今回は取っていないので、行まるごとの CSV は書かない） https://gazlog.jp/entry/gpu-daily-charts/
+  - 同じまとめのほかのモデル（12/2 集計）: RTX 5080 319,800円、RTX 5070 Ti 234,800円、RTX 5070 149,980円（30日 -4.35%）、RTX 5060 Ti 16GB 143,980円、RTX 5060 Ti 8GB 94,780円、RTX 5060 79,800円、RTX 5050 59,800円、RX 9070 XT 145,900円、RX 9070 125,800円、RX 9070 GRE 90,710円、RX 9060 XT 16GB 95,800円（+6.68%）、RX 9060 XT 8GB 74,800円（-5.53%）。Arc B580 は在庫ありの価格が取れず（直近記録 78,012円、11/21）
+- うわさ: Nova Lake-S の 52 コア版は「Core Ultra 9 4990X BFC」（P16+E32+LP-E4）、44 コア版は「4980X BFC」（P16+E24+LP-E4）。4990X BFC の登場は2027年5月末〜9月、28コア版の 4970K BFC は2027年1月下旬〜3月の予定とされる。元はリーカー OneRaichu 氏の X 投稿で、Intel の公式発表ではない。価格の話はなし（GAZLOG 12/3、ニッチなPCゲーマー 12/3） https://gazlog.jp/entry/intel-novalake-bfc-dual-chip-lineup/ ／ https://www.nichepcgamer.com/archives/post-134484.html
+- うわさ: Zen 6 デスクトップ「Olympic Ridge」のファームウェアから、CCD ごとの個別OCやコア単位のクロック下限などの機能が見つかったとの話（HYDRA 開発者の解析、Tom's Hardware 12/2）。発売時期・性能の数値はなし https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits
+- アキバ店頭（AKIBA PC Hotline!「アキバお買い得価格情報（速報版）」12/4 公開、12/3 調査）: 単体CPU・グラボの特価は載っておらず、完成品PCと中古ノートのみ。MSI が指定の RTX 5070 Ti／5070／5060 Ti／5060 購入で先着200名に Steam ウォレット 10,000円分のキャンペーン（12/1〜12/31）。値下げではないので価格列は触らない https://akiba-pc.watch.impress.co.jp/docs/sale/2161797.html
+- PC Watch「本日みつけたお買い得品」に「VRAM 16GBのRadeon RX 9060 XTビデオカードが約4万7千円引き」（12/3）。本文が取得できず、製品・実売価格・何からの値引きかが未確認なので数字は使わない https://pc.watch.impress.co.jp/docs/news/todays_sales/2161430.html
+- メモリ高騰の特集（PC Watch 12/4）: DDR5 48GB×2 が2025年夏の8倍超で31万円。CPU・グラボ単体の価格の話はなし https://pc.watch.impress.co.jp/docs/topic/feature/2161822.html
+- 12/3〜12/4 に話題になったデスクトップCPU・GPUのベンチマーク結果は見つからず（4Gamer ハードウェアの 12/3 分にもCPU・グラボの記事なし） https://www.4gamer.net/indextop/hw_news.html
+- 確認できなかったもの: エルミタージュ秋葉原のニュース一覧・CPU タグ一覧（取得できず）、AKIBA PC Hotline! のニュース一覧（取得できず）、価格.com グラボ新製品ニュース。12月前半の AKIBA PC Hotline!「CPU価格」記事は検索ではまだ見つからず。Ryzen 8000 新モデル（8695G など）の国内発売日の情報もまだなし。次回の注目: 12月前半の「CPU価格」記事、Ryzen 8000 新モデルの国内発売、Amazon セール終盤（〜12/7）
+
+---
+
+## 2026-12-03（木）
+
+**動きなし**（12/2〜12/3 にゲーム向けデスクトップCPU・グラボの国内発売、発売日確定、店頭相場の10%以上の変動は見つからず）。スプレッドシートの変更提案なし。
+
+### メモ（スプレッドシート対象外）
+- 前回の宿題: Ryzen 5 8495GE の TDP は **35W** で確定扱いでOK。StorageReview（12/2）の表も 35W で、エルミタージュと一致（Tom's Hardware の 65W が誤り）。同記事によると AMD は製品ページを追加しただけで正式発表はしておらず、価格・発売日は未公開。法人向けの Ryzen 7 PRO 8695G（65W）も同時に追加されていた。キャッシュ容量はここにも載っていない https://www.storagereview.com/news/amd-ryzen-8000-desktop-processors-8695g-8595g-am5?amp=
+- ワークステーション向けグラボの国内発売が2件（AI・業務用で 3DMark の出典もないので GPU シートには追加しない）
+  - ASUS「UGen Intel Arc Pro B70」（32GB GDDR6 ECC、Xeコア32基）が **12/4 発売**、市場想定売価 **354,800円**（エルミタージュ 12/3） https://www.gdm.or.jp/pressrelease/2026/1203/663041
+  - ASRock「Intel Arc Pro B65 Creator 32GB」がアキバに入荷、店頭価格 **289,800円**（AKIBA PC Hotline! 12/3。価格.com では 11/27 発売で記録済み） https://akiba-pc.watch.impress.co.jp/docs/news/news/2161394.html
+- Intel の CES 2027 基調講演は **日本時間 1/6（水）朝8時〜**（Intel が 11/30 に案内）。「Core Ultra シリーズ4」（Nova Lake-S とみられる）が披露される見込み。店頭発売かレビュー解禁は2月下旬という予想は GAZLOG の推測で、公式ではない（GAZLOG 12/2） https://gazlog.jp/entry/intel-nova-lake-s-teaser/
+- うわさ: TSMC が GeForce RTX 50／Radeon RX 9000 の GPU 製造価格を2027年1〜3月から10〜15%上げるとの報道（博板堂・工商時報、どちらも未確認）。店頭への反映は3〜4月ごろで、記事の試算では RTX 5070 の平均価格が約15.9万円→約17.5〜18.2万円。試算は記事筆者によるもので実際の値上がりではない（GAZLOG 12/2） https://gazlog.jp/entry/geforce-radeon-price-up-by-tsmc/
+- うわさ: GeForce RTX 60（Rubin）の発売日程が決まり始め、2028年登場か（GAZLOG 12/2、The FPS Review 12/2） https://gazlog.jp/entry/geforce-rtx-6000-with-4-gpu/ ／ https://thefpsreview.com/2026/12/02/its-rumored-that-nvidias-consumer-rubin-gpus-aka-rtx-60-series-now-have-schedules-and-we-should-be-optimistic-about-a-2028-release
+- GAZLOG の価格ティッカー（12/2表示）: RTX 5070 最安 149,980円（12/1 の 148,500円から +1.0%）、RX 9070 XT 最安 145,900円（前日比 0.0%）。大きな動きなし https://gazlog.jp/
+- 12/2〜12/3 に話題になったデスクトップCPU・GPUのベンチマーク結果は見つからず。4Gamer ハードウェアの 12/2〜3 分も GeForce 621.47 ドライバの記事のみ https://www.4gamer.net/hardware/
+- 確認できなかったもの: AKIBA PC Hotline! のPCパーツ一覧・「相場調査」一覧、価格.com グラボ新製品ニュース、GAZLOG の GPU 価格まとめ（いずれも今回はこの環境から取得できず）。12月前半の「CPU価格」記事が出ているかは未確認。次回の注目: 12月前半の AKIBA PC Hotline!「CPU価格」記事、Ryzen 8000 新モデルの国内発売日、Amazon セール終盤（〜12/7）
+
+---
+
+## 2026-12-02（水）
+
+### 1. AMD が AM5 向け Ryzen 8000 の新モデル7製品を発表（国内の発売日・価格は未定）★
+- **何があった**: AMD が12月1日（現地時間）、Socket AM5 用の Ryzen 8000 シリーズ新モデル7製品の情報を公開。いずれも既存モデルよりブーストの最大クロックが100MHz低い（エルミタージュ秋葉原）。価格・一般販売開始日は未発表で、Tom's Hardware は「箱売り（リテール）で出るとみられる」としている。エルミタージュは「現時点で国内での発売日や価格はアナウンスされていない」
+- **仕様**（コア/スレッド・最大クロック・内蔵GPU・TDP はエルミタージュ、ベースクロックと NPU は Tom's Hardware の表から）:
+
+  | モデル | コア/スレッド | ベース/最大 | 内蔵GPU | TDP | NPU |
+  |---|---|---|---|---|---|
+  | Ryzen 7 8695G | 8/16 | 4.1/5.0GHz | Radeon 780M | 65W | 16 TOPS |
+  | Ryzen 7 8695F | 8/16 | 4.0/4.9GHz | なし | 65W | 16 TOPS |
+  | Ryzen 5 8595G | 6/12 | 4.2/4.9GHz | Radeon 760M | 65W | 16 TOPS |
+  | Ryzen 5 8495G | 6/12 | 3.4/4.9GHz | Radeon 740M | 65W | なし |
+  | Ryzen 5 8495GE | 6/12 | 3.3/4.9GHz | Radeon 740M | 35W | なし |
+  | Ryzen 5 8395F | 6/12 | 4.1/4.6GHz | なし | 65W | なし |
+  | Ryzen 3 8295GE | 4/8 | 3.4/4.8GHz | Radeon 740M | 35W | なし |
+
+  - 出典間の食い違い: Ryzen 5 8495GE の TDP（エルミタージュ 35W／Tom's Hardware の表 65W）。ほかの GE モデルが 35W なので 35W のほうが自然だが、AMD 公式の製品ページは今回見つけられず未確認
+  - キャッシュ容量はどちらの記事にも載っていない
+- **出典**:
+  - エルミタージュ秋葉原「AMD、Ryzen 8000シリーズの新モデル『Ryzen 7 8695G』など計7製品の情報公開」(2026/12/2) https://www.gdm.or.jp/pressrelease/2026/1202/662914
+  - Tom's Hardware「AMD launches new Ryzen 8000 APUs for the AM5 socket」(2026/12/1) https://www.tomshardware.com/pc-components/cpus/amd-launches-new-ryzen-8000-apus-for-the-am5-socket-ryzen-7-8695g-includes-eight-zen-4-cores-radeon-780m-igpu-and-npu
+  - 参考（本文は取得できず未確認）: TechPowerUp https://www.techpowerup.com/355393/amd-expands-ryzen-8000-with-ryzen-7-8695g-and-six-more-zen-4-skus
+- **スプレッドシート**: **今は追加しない**。PassMark スコアも国内価格もまだないので、行を入れてもサイトに表示されない（`score > 0` の行だけ読み込むため）。国内発売＋PassMark が出たら、上の表の値で CPUシートの行を作る（`ソケット` 列があれば `AM5`）
+- **サイト的な価値**: 「8695G」「8700G との違い」で検索が出るタイミングは国内発売日。今は発売待ち。既存の Ryzen 5 8500G／8600G は 11/28 の回で値上がりを記録しているので、新モデルの価格次第でコスパ順位が動く
+
+### その他（スプレッドシート対象外）
+- PowerColor「Radeon AI PRO R9700」（AI PRO R9700 32G-B、32GB GDDR6、ブロワーファン）が発売、店頭価格 **369,000円**。AI・ワークステーション向けで、GPU シートの 3DMark Time Spy の出典もないため追加提案なし（AKIBA PC Hotline! 12/2） https://akiba-pc.watch.impress.co.jp/docs/news/news/2161017.html
+- Intel が「Core Ultra シリーズ4」のカウントダウン動画を公式Xで公開（12/1 米国時間）。中身は「arriving soon」のみで、仕様・価格・発売日なし。PC Watch は例年どおり1月の CES で発表されると予想（PC Watch 12/2） https://pc.watch.impress.co.jp/docs/news/2161100.html
+- Intel が第14世代 Core（i9-14900〜i3-14100F、Intel Processor 300 の計10モデル）の付属クーラーを変更、新クーラー同梱品の出荷は 2027/1/22 から。価格の話はなし（エルミタージュ 12/2） https://www.gdm.or.jp/pressrelease/2026/1202/662924
+- GAZLOG の GPU 価格まとめ（**2026-12-01 集計**、国内最安）: RTX 5070 148,500円、RX 9070 XT 145,900円（11/30 のティッカー 148,000円から -1.4%、%はこちらで計算）、RTX 5080 319,800円、RTX 5070 Ti 234,800円、RTX 5060 Ti 16GB 143,980円、RTX 5060 79,800円、RX 9060 XT 16GB 95,800円、RX 9070 GRE 90,710円。30日変動はすべて ±8% 未満で、10%以上動いたものはなし https://gazlog.jp/entry/gpu-daily-charts/
+- 12/1〜12/2 に話題になったデスクトップCPU・GPUのベンチマーク結果は見つからず（ノート向け Zen 6「Medusa Point」の Geekbench リークはあり、デスクトップではないので対象外）
+- 確認済みで新着なし: 価格.com グラボ新製品ニュース（最新は 11/27 のまま）、PC Watch「本日みつけたお買い得品」12/2 分（RTX 5070 搭載ノートなど、単体パーツはなし） https://news.kakaku.com/prdnews/cd=pc/ctcd=0550/ ／ https://pc.watch.impress.co.jp/docs/news/todays_sales/2161070.html
+- 確認できなかったもの: AKIBA PC Hotline!「RyzenシリーズやDDR5メモリなどがお得！Amazonブラックフライデー」(12/1) の本文（取得できず） https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2160591.html 。Amazon 本セール中の Ryzen 価格は 12/1 の回の数値が最新。次回の注目: 12月前半の AKIBA PC Hotline!「CPU価格」記事、Ryzen 8000 新モデルの国内発売日
+
+---
+
+## 2026-12-01（火）
+
+**動きなし**（11/30〜12/1 に新しいデスクトップCPU・グラボの国内発売、発売日確定、店頭相場の10%以上の変動は見つからず）。スプレッドシートの変更提案なし。
+
+### メモ（スプレッドシート対象外）
+- Amazon BF本セール（11/30〜12/7）の価格を fpsjp で再確認（**2026/11/30 07:23時点**）。前回（11/29 07:23時点）からの動きは小さく、10%以上動いたCPU・グラボはなし。期間限定なので価格列は引き続き据え置き
+  - Ryzen 9 9900X 64,192円 → **68,746円**（+7.1%、セール幅が縮小）、Ryzen 7 9850X3D 71,724円 → 72,410円、Ryzen 5 9600X 35,376円 → 35,428円、Core Ultra 7 265K 46,453円 → 46,260円、Core Ultra 7 270K Plus 51,235円 → 50,621円（%はこちらで計算）
+  - 据え置き: Ryzen 9 9900X3D 89,889円、Ryzen 7 9800X3D 64,620円、Ryzen 7 9700X 44,820円、RTX 5060（MSI VENTUS 2X OC）79,800円
+  - 新たに掲載: Core Ultra 5 250KF Plus 32,929円（参考価格 41,930円）。前回あった Ryzen 9 9950X と Core Ultra 5 250K Plus は今回の一覧から外れていた
+  - 出典: EAA FPS News「【ブラックフライデー2026】Amazonでセール中のPCパーツ37品まとめ」(2026/11/30更新) https://fpsjp.net/archives/587758
+- GAZLOG の価格ティッカー（11/30）: RTX 5070 最安 148,500円（前日比 -1,300円）、RX 9070 XT 最安 148,000円（前日比 0.0%）。日次スナップショットで大きな動きなし https://gazlog.jp/
+- うわさ: Intel Razor Lake-S の P-Core 12コア版はキャッシュ120MB、8+16版は144MBのまま（GAZLOG 11/30）。発売時期・価格の話ではない https://gazlog.jp/entry/intel-razor-lake-s-12p-model-120mb-bllc/
+- 話題: 焼損した RTX 5090（ZOTAC）がメルカリで50万700円で取引（GAZLOG 12/1）。中古ジャンク品で国内相場の話ではない https://gazlog.jp/entry/junk-geforce-rtx-5090-sold-at-500k-yen/
+- 確認済みで新着なし: AKIBA PC Hotline! のPCパーツ一覧（12/1分はメモリ・ケース・冷却・SSDのみ、CPUカテゴリの最新は 9/9）、価格.com グラボ新製品ニュース（最新は 11/27 の ASUS DUAL-RTX5070-12G-EVO）、AKIBA PC Hotline!「相場調査」（最新CPU記事は 11/26 で記録済み）
+  - https://akiba-pc.watch.impress.co.jp/category/pcparts/ ／ https://news.kakaku.com/prdnews/cd=pc/ctcd=0550/ ／ https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/index.html
+- 11/30〜12/1 に話題になったデスクトップCPU・GPUのベンチマーク結果は見つからず
+- 確認できなかったもの: ニッチなPCゲーマーのトップ（取得できず）、PC Watch「本日みつけたお買い得品」の 11/30〜12/1 分。次回の注目: 12月前半の AKIBA PC Hotline!「CPU価格」記事、Amazon セール終盤（〜12/7）の価格
+
+---
+
+## 2026-11-30（月）
+
+### 1. Amazonブラックフライデーで Ryzen が店頭最安より1〜2割安い（一時的な値下がり）★
+- **何があった**: 11/28 の回で「アキバ店頭では Ryzen が値上がり」と書いたが、Amazon のBFセール（先行 11/27〜29、本セール 11/30〜12/7）では人気の Ryzen が店頭最安（AKIBA PC Hotline!、11/21調査）を10〜19%下回っている。価格は fpsjp が **2026/11/29 07:23 時点**として載せているもの（Amazon価格なので変動あり）
+- **店頭最安との比較**（店頭は 11/28 の回に載せた値。%はこちらで計算）:
+
+  | モデル | Amazonセール価格 | Amazon参考価格 | 店頭最安(11/21) | 店頭比 |
+  |---|---|---|---|---|
+  | Ryzen 9 9900X | 64,192円 | 81,618円 | 78,970円 | -18.7% |
+  | Ryzen 5 9600X | 35,376円 | 45,658円 | 41,800円 | -15.4% |
+  | Ryzen 9 9900X3D | 89,889円 | 116,971円 | 102,690円 | -12.5% |
+  | Ryzen 7 9850X3D | 71,724円 | 93,739円 | 81,800円 | -12.3% |
+  | Ryzen 7 9800X3D（Amazon.co.jp限定品） | 64,620円 | 93,738円 | 71,800円 | -10.0% |
+  | Ryzen 7 9700X（Amazon.co.jp限定品） | 44,820円 | 51,315円 | 44,800円 | ±0 |
+  | Core Ultra 7 265K | 46,453円 | 53,061円 | 44,980円 | +3.3%（店頭のほうが安い） |
+
+  - そのほか（店頭比較なし）: Ryzen 9 9950X 96,955円、Core Ultra 7 270K Plus 51,235円、Core Ultra 5 250K Plus 35,624円、GeForce RTX 5060（MSI VENTUS 2X OC）79,800円
+  - ちもろぐは Ryzen 7 9800X3D（正規代理店品）がクーポンで **59,120円**（ポイント込み実質5.6万円）、「直近1〜2年のセールと比べて類を見ない安さ」と紹介。ただしこの数値はページ後半の要約経由で本文を直接確認できていない＋クーポンは出たり消えたりするので参考扱い
+  - 数値が出典間で食い違うもの: Core Ultra 7 270K Plus（fpsjp 51,235円／ちもろぐ 49,280円）
+- **出典**:
+  - EAA FPS News「【ブラックフライデー2026】Amazonでセール中のPCパーツ40品まとめ」(2026/11/27公開、11/29更新) https://fpsjp.net/archives/587758
+  - ちもろぐ「2026年のAmazonブラックフライデー」(2026/11/27公開、11/29更新) https://chimolog.co/amazon-bf-2026/
+  - 店頭最安: AKIBA PC Hotline!「11月後半のCPU価格」(2026/11/26) https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2158919.html
+- **スプレッドシート**: 変更提案なし（12/7までの期間限定セール価格なので価格列は据え置き。11/28 の回の価格更新提案はそのまま有効）
+- **サイト的な価値**: 「9800X3D 安い」「ブラックフライデー CPU」の検索が今週いちばん伸びるタイミング。ランキングページに「12/7までAmazonセールで店頭より安い」みたいな一言を出せると刺さりそう（シートは触らずにページ側の注記で）
+
+### その他（スプレッドシート対象外）
+- 新しいデスクトップCPU・グラボの国内発売・発売日確定は 11/28〜30 には見つからず。AKIBA PC Hotline! の週末まとめ（11/30、11/23〜29分）で取り上げられたCPUは 11/27 の Ryzen 5 5500F だけ（記録済み） https://akiba-pc.watch.impress.co.jp/docs/news/news/2160201.html
+- ミニPCの発売: MINISFORUM M2 PRO（Core Ultra X7 358H）、GMKtec の Ryzen AI Max+ PRO 搭載機（125万円）。単体CPUではないので対象外 https://akiba-pc.watch.impress.co.jp/docs/news/news/2160219.html ／ https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html
+- うわさ・予定: RDNA 5 Radeon は Linux 対応が早く進んでいて発売は予定どおり2027年後半か（GAZLOG 11/28） https://gazlog.jp/entry/amd-rdna5-linux-driver-fast-pace/ 、RTX 5090 の中国での買い集めは続く見通し（GAZLOG 11/29） https://gazlog.jp/entry/blackwell-gpu-banned-rtx5090-demand/
+- 11/28〜30 に話題になったデスクトップCPU・GPUのベンチマーク結果は見つからず
+- 確認できなかったもの: PC Watch「本日みつけたお買い得品」の 11/29〜30 分、Amazon 本セール（11/30〜）開始後の価格。次回は本セール中の価格と、12月前半の AKIBA PC Hotline!「CPU価格」記事を見る
+
+---
+
+## 2026-11-29（日）
+
+**動きなし**（新しいデスクトップCPU・グラボの国内発売、発売日確定、店頭相場の10%以上の変動は見つからず）。スプレッドシートの変更提案なし。
+
+### メモ（スプレッドシート対象外）
+- Amazonブラックフライデー先行セール（〜11/29 23:59、本セールは 11/30 0:00〜12/7 23:59）で ASUS Dual GeForce RTX 5070 12GB GDDR7 OC Edition が **151,309円**（Amazonの参考価格 187,676円から約19%引き）。参考価格はAmazon表示の値で店頭相場との比較ではない＋期間限定なので価格列は更新しない。セール全体の記事はCPU・グラボの個別価格を載せていない
+  - 電撃オンライン (2026/11/28) https://dengekionline.com/article/202611/95362
+  - ニッチなPCゲーマー (2026/11/29) https://www.nichepcgamer.com/archives/post-134187.html
+- AKIBA PC Hotline! のグラボ記事は 11/28 の DLSS 5 レビュー（ホグワーツ・レガシー、RTX 5070で検証）が最新。新製品・価格の記事ではない https://akiba-pc.watch.impress.co.jp/docs/parts_review/showcase/2160024.html
+- Intel Razor Lake-AX のES品とされる写真リーク（オンパッケージメモリ最大128GB、11/27）とメモリ構成のうわさ（11/28）。デスクトップ向けかは不明で、うわさ段階 https://www.nichepcgamer.com/archives/post-134293.html ／ https://www.nichepcgamer.com/archives/post-134323.html
+- GIGABYTE製グラボ環境でゲームがカクつく不具合、原因は GIGABYTE Control Center と GeForce ドライバ（11/29、対処法あり） https://www.nichepcgamer.com/archives/post-134352.html
+- 確認できなかったもの: AKIBA PC Hotline! トップと PC Watch の記事一覧はこの環境から取得できず。週末のアキバ店頭特価（11/28〜29調査分）は未確認なので、明日以降の回で拾う
+- 次回の注目: 11/30 からの Amazon 本セール、12月前半の AKIBA PC Hotline!「CPU価格」記事（Ryzen 値上がりが続くか）
+
+---
+
+## 2026-11-28（土）
+
+### 1. CPU国内価格: Core Ultra 5 245K が初の3万円割れ、Ryzenは軒並み値上がり ★
+AKIBA PC Hotline! の「11月後半のCPU価格」（11/26公開、調査日 11/14〜11/21、アキバ店頭の**最安値・税込**）。比較対象は前回調査（10/31〜11/7）。
+- **何があった**: Intel Core Ultra 200S が値下がり、AMD Ryzen は値上がりが目立つ。245K が3万円を割るのは今回が初めて（記事より）。Ryzen 5 9600 が 9600X より高くなる逆転も起きている
+- **10%前後以上動いた主なモデル**（前回価格と%は記事の「前回比」から計算）:
+
+  | モデル | 今回最安 | 前回比 | 前回 | 変化率 |
+  |---|---|---|---|---|
+  | Core Ultra 5 245K | 29,980円 | -3,000 | 32,980円 | -9.1% |
+  | Core Ultra 7 265K | 44,980円 | -4,820 | 49,800円 | -9.7% |
+  | Ryzen 9 9900X3D | 102,690円 | -10,110 | 112,800円 | -9.0% |
+  | Ryzen 7 8700F | 34,980円 | +12,000 | 22,980円 | +52.2%（在庫ショップ減少、3店のみ） |
+  | Ryzen 5 9600 | 42,580円 | +10,000 | 32,580円 | +30.7% |
+  | Ryzen 9 9900X | 78,970円 | +15,170 | 63,800円 | +23.8% |
+  | Ryzen 7 9850X3D | 81,800円 | +11,750 | 70,050円 | +16.8% |
+  | Ryzen 5 7600 | 36,480円 | +4,880 | 31,600円 | +15.4% |
+  | Ryzen 5 8500G | 28,980円 | +3,480 | 25,500円 | +13.6% |
+  | Ryzen 5 8600G | 36,800円 | +3,670 | 33,130円 | +11.1% |
+  | Ryzen 7 9800X3D | 71,800円 | +6,000 | 65,800円 | +9.1% |
+
+  - 変化なし: Ryzen 7 9700X 44,800円、Ryzen 5 9600X 41,800円、Ryzen 7 7800X3D 54,800円、Ryzen 5 5600 19,980円 など
+  - 値上がりの理由は記事に書かれていない（8700F と Core Ultra 9 285 だけ「在庫ショップ数の減少」と記載）
+- **出典**:
+  - AKIBA PC Hotline!「『Core Ultra 5 245K』が初の3万円割れ、Ryzenは値上がりの動きが目立つ [11月後半のCPU価格]」(2026/11/26) https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2158919.html
+  - 前回分: AKIBA PC Hotline!「11月前半のCPU価格」(2026/11/12) https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2155701.html
+- **スプレッドシート（CPUシート）の価格更新提案**: シートに該当行がある場合、**`価格(円)` 列だけ**を下の値に直す（スコアなど他の列は既存のまま。`コスパ指数` は既存の式で再計算）。行がない場合は追加しない（出典つきのスコアを今回取っていないため）
+  ```csv
+  CPU名,価格(円)
+  Core Ultra 5 245K,29980
+  Core Ultra 7 265K,44980
+  Ryzen 9 9900X3D,102690
+  Ryzen 7 8700F,34980
+  Ryzen 5 9600,42580
+  Ryzen 9 9900X,78970
+  Ryzen 7 9850X3D,81800
+  Ryzen 5 7600,36480
+  Ryzen 5 8500G,28980
+  Ryzen 5 8600G,36800
+  Ryzen 7 9800X3D,71800
+  ```
+  - 注意: アキバ店頭の最安値（2〜6店）で、調査は 11/21 時点。11/30〜のAmazonブラックフライデー本セールで一時的にまた動く可能性あり
+  - シートの現在値はこちらから読めなかった（シートのCSVにアクセスできない環境）ので、すでに同じ値なら更新不要
+- **サイト的な注意**: フォールバック用の内蔵データ（`index.html` の BPARTS）は Ryzen 7 9800X3D 89,800円、Core Ultra 7 265KF 48,880円（店頭は 41,980円）と古い。「コスパ最強CPU」系のランキングが今の相場とずれる
+- **サイト的な価値**: 「245K 3万円」「Ryzen 値上がり」「Intel と AMD どっちが安い」系の話題に乗れる。今は Intel 側のコスパが上がっているので、ランキングの価格が新しいほど検索で来た人に刺さる
+
+### 2. 参考: GeForce RTX 50 の卸価格は下落継続、ただし供給減のうわさ（背景情報）
+- 11/23 と 11/16 の卸価格比較で RTX 5070 が約300元（約6,900円）、5060 Ti 8GB が約150元、5060 Ti 16GB が約100元、5060 が約50元下がった（中国のサプライチェーン筋、ニッチなPCゲーマー経由）
+- 一方、NVIDIA がボードパートナーに「中国向けゲーミングGPUの供給が 2026年Q4（11月〜翌1月）に前期比20〜30%減る」と伝えたとのリーク（中国フォーラム 博板堂、NVIDIA未確認）。国内価格がこの先また上がる要因になりうる
+- **出典**:
+  - ニッチなPCゲーマー (2026/11/23) https://www.nichepcgamer.com/archives/post-134236.html
+  - ニッチなPCゲーマー (2026/11/26) https://www.nichepcgamer.com/archives/post-134271.html
+- **スプレッドシート**: 変更提案なし（卸価格・うわさ段階のため）
+
+### その他（スプレッドシート対象外）
+- 11/27〜28 に新しいデスクトップCPU・グラボの国内発売記事はなし（AKIBA PC Hotline! トップは 11/27 12:30 更新が最新、価格.com 新製品ニュースのグラボは 11/25 の ASRock Intel Arc Pro B65 Creator 32GB〈ワークステーション向け、11/27発売〉が最新） https://akiba-pc.watch.impress.co.jp/ ／ https://news.kakaku.com/prdnews/cd=pc/ctcd=0550/id=160556/
+- PC Watch の 11/28 のお買い得品は Mac mini などで、CPU・グラボ単体のセールはなし https://pc.watch.impress.co.jp/docs/news/todays_sales/2160187.html
+- 4Gamer: NVIDIA RTX Spark（N1X）搭載ノート ProArt P16 のゲーム性能検証（11/27、ノート向けSoCなのでシート対象外） https://www.4gamer.net/games/050/G105051/20261126054/
+- Intel Nova Lake-S（28コア）の PassMark リークは 10/26 の話で今回の範囲外 https://www.techpowerup.com/354143/28-core-intel-nova-lake-s-cpu-shows-promising-performance-boost-in-leaked-benchmark
+
+---
+
+## 2026-11-27（金）
+
+### 1. Ryzen 5 5500F が国内発売（新製品）★
+- **何があった**: Socket AM4 の新CPU「Ryzen 5 5500F」（100-100001905BOX）が11月27日11時から国内販売開始。店頭価格は **16,980円**。6コア12スレッド、ベース3.0GHz／最大4.4GHz、TDP 65W、Wraith Stealthクーラー付属。内蔵GPUなし（ディスクリートGPU必須）。既存の Ryzen 5 5500 に比べてベースクロックは下がった（3.6→3.0GHz）が、ブーストは上がり（4.2→4.4GHz）、PCIe Gen4 に対応
+- **ベンチ**: PassMark CPU Mark **20,398**（シングル 3,249、サンプル数79、2026/11/27時点）。Ryzen 5 5500（19,246）より約6%高い
+- **出典**:
+  - AKIBA PC Hotline!「AM4環境の新CPU『Ryzen 5 5500F』が発売、価格は16,980円」(2026/11/27) https://akiba-pc.watch.impress.co.jp/docs/news/news/2159563.html
+  - AMD公式 製品ページ（仕様） https://www.amd.com/ja/products/processors/desktops/ryzen/5000-series/amd-ryzen-5-5500f.html
+  - PassMark 5500F vs 5500 https://www.cpubenchmark.net/compare/7509vs4807/AMD-Ryzen-5-5500F-6--vs-AMD-Ryzen-5-5500
+  - 参考: エルミタージュ秋葉原 (2026/11/27) https://www.gdm.or.jp/crew/2026/1127/662240 （取得できず未確認）
+- **スプレッドシート（CPUシート）に追加提案**:
+  ```csv
+  CPU名,PassMarkスコア,コア数,スレッド数,TDP,クロック,キャッシュ,価格(円),コスパ指数
+  Ryzen 5 5500F,20398,6,12,65W,3.0/4.4GHz,19MB (L2 3MB + L3 16MB),16980,
+  ```
+  - `ソケット` 列がある場合は `AM4`
+  - `コスパ指数` は既存行と同じ計算式で埋めてください（式がリポジトリ内にないので空欄にしています）
+  - `クロック` `キャッシュ` の書式は既存行に合わせて調整してください
+- **サイト的な価値**: 「AM4 アップグレード」「1万円台 CPU」系の検索需要に合う。PC構成ビルダーは今 LGA1700/AM5 前提のパーツしかないので、AM4 の安価構成を入れるならマザーボード側（B550等）の追加も必要
+
+### 2. Amazonブラックフライデー先行セールでグラボが1万円以上安く（一時的な値下がり）
+11/30〜12/7 の本セールの前の先行セール。価格は期間限定なので、**スプレッドシートの価格列は更新しない**のをおすすめ（セール終了で戻る可能性が高い）。
+- **GeForce RTX 5060**（MSI 8G VENTUS 2X OC V1）: **79,800円**（11/26比 10,088円引き、約11%減）。ただし国内最安は11/3時点ですでに79,800円（gaming-st調べ）で、相場より下がったわけではない
+- **Radeon RX 9060 XT 16GB**（ASRock Challenger、ドスパラ公式ストア）: **81,800円**（直近より18,000円安い、約18%減）。gaming-st が集計した11/2の国内最安 93,737円 と比べても約13%安く、今回いちばん大きい動き
+- **Radeon RX 9070 GRE 12GB**（ASUS PRIME OVER EDITION）: **90,719円**（直近より10,081円引き、約10%減）
+- **出典**:
+  - PC Watch「本日みつけたお買い得品」(2026/11/27) https://pc.watch.impress.co.jp/docs/news/todays_sales/2159814.html
+  - ゲーミングスタイル GPU価格レポート（11/2時点の国内最安、11/3更新） https://gaming-st.com/news/gpu-price-report-2026-04/
+- **スプレッドシート**: 変更提案なし（一時的なセール価格のため）
+
+### 3. 参考: RTX 50シリーズの国内価格は高止まり（背景情報、48時間より前）
+- メモリ高騰の影響で、10月上旬→11月上旬に RTX 5080 が約26%、RTX 5060 Ti 8GB が約30% 上がった（gaming-st、国内通販最安の集計）。ドスパラ最安では RTX 5070 Ti 234,780円、RTX 5080 329,800円、RTX 5090 1,098,000円（AUTOMATON、11/9）
+- 11/20 のアキバでは ROG Astral RTX 5090 が150万円超え（AKIBA PC Hotline!）
+- **サイト的な注意**: フォールバック用の内蔵データ（`index.html` の BPARTS）の GPU 価格は RTX 4090 239,800円など旧世代・旧価格のまま。スプレッドシート側の GPU 価格も今の相場とずれている可能性があるので、一度見直すと良さそう
+- **出典**:
+  - ゲーミングスタイル (2026/11/4公開・11/7更新) https://gaming-st.com/news/rtx50-november-price-hike-colorful-galax-japan/
+  - AUTOMATON (2026/11/9) https://automaton-media.com/articles/newsjp/20261109-478291/
+  - AKIBA PC Hotline!「アキバお買い得価格情報（11月19日～20日調査）」 https://akiba-pc.watch.impress.co.jp/docs/sale/2158015.html
+
+### その他（スプレッドシート対象外）
+- ASUS「TUF Gaming Radeon RX 9070 XT Onimusha Way of the Sword Edition」が11/27発売、店頭価格249,800円（ゲームクーポン付きのコラボモデル。GPU自体は既存の RX 9070 XT なので行の追加は不要） https://akiba-pc.watch.impress.co.jp/docs/news/news/2159623.html
+- PC Watch の 11/25〜26 の記事には、デスクトップCPU/GPUの新製品・価格・ベンチの話題はなし https://pc.watch.impress.co.jp/backno/top/index.html
