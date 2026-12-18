@@ -10,6 +10,25 @@ CSVの列は `index.html` の読み込み処理に合わせている:
 
 ---
 
+## 2026-12-18（金）
+
+**動きなし**（12/17〜12/18 にゲーム向けデスクトップCPU・GPUの新チップの発表・国内発売・発売日確定、人気モデルの10%以上の値下がりは見つからず。12/18 発売の2枚は前回記録済み）。スプレッドシートの変更提案なし（12/10 の Ryzen 9000 価格更新の提案はそのまま有効）。
+
+### メモ（スプレッドシート対象外）
+- GPU 価格: GAZLOG の GPU 価格まとめが **2026-12-17 集計**に更新（在庫ありの最安）。12/15 集計からの変化は **RTX 5070 149,980円→149,800円**（-180円）だけで、ほかは横ばい: RTX 5050 67,970円、RTX 5060 78,800円、RTX 5060 Ti 8GB 93,800円、RTX 5060 Ti 16GB 131,980円、RTX 5070 Ti 239,800円、RTX 5080 319,800円、RTX 5090 1,299,980円、RX 9060 XT 8GB 74,800円、RX 9060 XT 16GB 89,980円、RX 9070 GRE 94,800円、RX 9070 125,800円、RX 9070 XT 149,800円。Arc B580 は在庫ありの価格が未確認のまま（直近記録 66,480円、12/6） https://gazlog.jp/entry/gpu-daily-charts/
+- CPU 価格（参考）: 価格.com の CPU 売れ筋ランキング（**12/17 更新**、集計 12/10〜12/16）の最安値は Ryzen 7 9800X3D 57,181円、Core Ultra 7 270K Plus 49,980円、Ryzen 7 9700X 40,000円、Ryzen 7 5800X3D 10th Anniversary Edition 50,076円、Ryzen 7 5700X 29,800円、Ryzen 9 9950X3D 109,500円、Ryzen 9 5900XT 53,429円、Ryzen 5 5500GT 20,980円、Core Ultra 5 250K Plus 34,536円、Core i5-14400F 24,980円。9800X3D は 12/13 の日別最安 54,592円から約 +4.7%（%はこちらで計算）で少し戻したが、12/10 の提案値 57,800円（店頭）とほぼ同じなので提案はそのまま https://kakaku.com/pc/cpu/ranking_0510/
+  - 5800X3D 10th Anniversary Edition は 7月発売の既存品（新製品ではない）
+- 12/18 発売の2枚（前回記録済み）: ASUS「ROG Strix GeForce RTX 5070 Ti 16GB GDDR7」が 12/18 ドスパラ専売で発売、301,800円（財経新聞 12/18）。RTX 5070 Ti 最安 239,800円より上の高級モデルなのでシートは変わらない https://www.zaikei.co.jp/article/20261218/883136.html
+- うわさ・ベンチ: Nova Lake-S 最上位「Core Ultra 9 4970K BFC」の内蔵GPU（16 CU、最大 3,100MHz）が Geekbench 6 OpenCL で 13,845。記事の比較では Core Ultra 9 285K（約20,000）より 30〜32% 低く、UHD Graphics 770（約8,000）の約1.7倍。発売前サンプルのリーク（GAZLOG 12/17） https://gazlog.jp/entry/core-ultra-9-4970k-bfc-igpu-geekbench-leak/
+- うわさ: Zen 6 世代のノート向け Ryzen（Medusa Point）は電力効率が現行より最大50%向上か（GAZLOG 12/17）。ノート向けなのでシート対象外 https://gazlog.jp/entry/zen6-medusa-point-power-efficiency-50-percent/
+- うわさ（海外、本文未確認）: Tom's Hardware の 12/16〜17 の見出しに Nova Lake のダイショット（L3 144MB）と「Core Ultra 7 4850K がリークのマルチコアで 270K Plus を上回る」記事。本文が取得できず数値は未確認 https://www.tomshardware.com/news/archive/2026/12
+- ドライバ: AMD Software 26.12.1（12/17、ゲーム対応版）。性能・価格の話ではない https://www.4gamer.net/games/022/G002212/20261217012/
+- アキバ特価: AKIBA PC Hotline!「アキバお買い得価格情報（速報版）」（12/18、調査 12/17）で CPU・グラボの目立つ特価は Palit RTX 4060 8GB の開封済みバルク品 45,980円（パソコン工房 秋葉原パーツ館）くらい。ツクモで MSI Z890 マザー＋対象CPU同時購入で最大15,000円引き（2027/1/14まで） https://akiba-pc.watch.impress.co.jp/docs/sale/2165840.html
+- PC Watch の 12/16〜18 分にデスクトップ向けCPU・グラボの新製品・価格記事はなし（RTX Spark ミニPC のみ）。エルミタージュの 12/18 分もCPU・グラボの発売なし（水冷・メモリ・ファンなど） https://pc.watch.impress.co.jp/backno/top/index.html ／ https://www.gdm.or.jp/pressrelease_tag/ces2027
+- 確認できなかったもの: AKIBA PC Hotline!「"長いトンネル"から抜け出しつつあるIntel、来年には新製品を複数投入」（12/17）の本文（取得の許可が出ず。製品名・時期は未確認） https://akiba-pc.watch.impress.co.jp/docs/news/news/2165472.html 、Tom's Hardware の記事本文。次回の注目: 12月後半のCPU価格（AKIBA PC Hotline!）、Radeon の店頭価格（1月の値上げうわさ）、CES 2027（日本時間 1/6〜）
+
+---
+
 ## 2026-12-17（木）
 
 **動きなし**（12/16〜12/17 にゲーム向けデスクトップCPU・GPUの新チップの発表・国内発売、人気モデルの10%以上の値下がりは見つからず。既存GPUの新しいカードが2枚 12/18 発売で確定したが、どちらもチップ単位の最安より高く、シートの行は変わらない）。スプレッドシートの変更提案なし（12/10 の Ryzen 9000 価格更新の提案はそのまま有効）。
