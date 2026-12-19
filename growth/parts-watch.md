@@ -10,6 +10,28 @@ CSVの列は `index.html` の読み込み処理に合わせている:
 
 ---
 
+## 2026-12-19（土）
+
+**動きなし**（12/18〜12/19 にゲーム向けデスクトップCPU・GPUの新チップの発表・国内発売、人気モデルの10%以上の値下がりは見つからず。既存GPUの新しいカードの発売確定は1枚あるが、価格はチップの最安と同じでシートの行は変わらない）。スプレッドシートの変更提案なし（12/10 の Ryzen 9000 価格更新の提案はそのまま有効）。
+
+### メモ（スプレッドシート対象外）
+- GPU 価格: GAZLOG の GPU 価格まとめが **2026-12-18 集計**に更新（在庫ありの最安）。12/17 集計からの変化（%はこちらで計算）: **RTX 5060 Ti 16GB 131,980円→143,800円（+9.0%、値上がり）**、RTX 5050 67,970円→68,800円（+1.2%）、RX 9070 GRE 94,800円→93,800円（-1.1%）。どれも10%未満。横ばい: RTX 5060 78,800円、RTX 5060 Ti 8GB 93,800円、RTX 5070 149,800円、RTX 5070 Ti 239,800円、RTX 5080 319,800円、RTX 5090 1,299,980円、RX 9060 XT 8GB 74,800円、RX 9060 XT 16GB 89,980円、RX 9070 125,800円、RX 9070 XT 149,800円。Arc B580 は在庫ありの価格が未確認のまま（直近記録 66,480円、12/6） https://gazlog.jp/entry/gpu-daily-charts/
+  - RTX 5060 Ti 16GB は 12/1〜12/6 の 143,980円〜139,980円の水準に戻った形。最安は PNY 製（TSUKUMO）143,800円で、別の価格トラッカーでも同じ値（12/18 18:05 集計） https://kaidoki.madosyo.com/m/s/gpu-geforce-rtx-5060-ti-16gb
+  - もう少し上がって10%を超える、または数日続くなら GPU シートの `価格(円)` 更新候補（そのときに改めて提案する）
+- 新製品（12/25 発売確定）: Crowxis（CFD販売）「CXA-RX9050-8G/TF/LP/BK」。Radeon RX 9050（7月に国内発売済みの既存チップ）のロープロファイル対応カード。ブースト 2,600MHz、GDDR6 8GB（18Gbps／128bit）、8ピン×1、推奨電源 400W、長さ 203mm・2スロット。**12/25（金）発売**、想定売価 **47,800円前後**（エルミタージュ 12/18） https://www.gdm.or.jp/pressrelease/2026/1218/665734
+  - RX 9050 8GB の国内最安は今も 47,800円（GIGABYTE GV-R9050GAMING OC-8GD、ドスパラ、12/19 更新の価格トラッカー）なので同額。シートの価格は変わらない https://gpuprix.com/ja/japan/gpus/radeon-rx-9050-8gb
+- 新製品（国内未定）: PowerColor「Red Devil Radeon RX 9070 XT 16GB GDDR6 Relics Edition」（RX9070XT 16G-E/OC/UV）を 12/18 に発表。紫外線で象形文字が浮かぶバックプレートの特別モデル。ブースト最大 3,060MHz（OC）、8ピン×3、推奨電源 900W、340mm。国内発売は未発表（エルミタージュ 12/18） https://www.gdm.or.jp/pressrelease/2026/1218/665821
+  - 欧州ではオランダの Alternate で 1,399ユーロ（税込）で販売開始との報道（Aroged 12/18） https://www.aroged.com/a-video-card-with-a-uv-pattern-and-a-mystery-powercolor-has-released-the-radeon-rx-9070-xt-red-devil-relics-edition-for-e1400/
+- RTX 5090: 北米の大手量販店で 12月から週あたりの入荷が1〜2枚→数十枚（約10倍）に増えたといううわさ（Moore's Law Is Dead 発、未確認）。国内最安は 1,299,980円で、在庫は10枚（11月中旬は3枚）。記事は国内価格が下がるとしても2027年初め以降と見ている（GAZLOG 12/18） https://gazlog.jp/entry/geforce-rtx-5090-supply-up-10x-in-north-america/
+- うわさ・ベンチ: Zen 6 のノート向け「Medusa Point」の試作品（22コア44スレッド、最大 3,954MHz、45W 想定）が Geekbench 6 でシングル 3,105／マルチ 21,277。記事の表では Ryzen AI Max+ 395（2,932／20,968）並み（GAZLOG 12/18）。ノート向けの試作品なのでシート対象外 https://gazlog.jp/entry/zen6-22core-medusa-point-geekbench-leak/
+- CPU のセット特価: Ryzen 7 9800X3D＋ASUS X870-F マザーのセットが 93,000円、数量限定（週刊アスキー 12/18 の見出し）。CPU 単体の相場の動きではない https://weekly.ascii.jp/archive/top/202612/
+- アキバ特価（エルミタージュ特価情報、12/18 取材）: ツクモeX. で GIGABYTE Radeon AI PRO R9700 AI TOP 32G が 369,800円（期間限定）。ほかはパソコン工房 秋葉原パーツ館の RTX 5060〜5080 搭載カードの数量限定特価、ツクモeX. の GeForce・Radeon 特価（12/20 まで）だが、個別の価格は書かれていない https://www.gdm.or.jp/specialprice
+- セール: パソコン工房「超 歳末大売り出し」が店舗 12/19〜12/31、通販 12/18 16:00〜12/31 11:59。CPU・グラボの個別価格は記事になし（AKIBA PC Hotline! 12/19） https://akiba-pc.watch.impress.co.jp/docs/news/news/2166156.html
+- PC Watch の GPU カテゴリは 12/14 の記事が最新のまま（12/19 時点） https://pc.watch.impress.co.jp/category/semicon_peripheral/gpu/
+- 確認できなかったもの: 価格.com のグラボ新着（12/10 時点のキャッシュしか取れず）、4Gamer の 12/18〜19 分、AKIBA PC Hotline! の「12月後半のCPU価格」（まだ出ていない）。次回の注目: RTX 5060 Ti 16GB の値上がりが続くか、12月後半のCPU価格、Radeon の店頭価格（1月の値上げうわさ）、CES 2027（日本時間 1/6〜）
+
+---
+
 ## 2026-12-18（金）
 
 **動きなし**（12/17〜12/18 にゲーム向けデスクトップCPU・GPUの新チップの発表・国内発売・発売日確定、人気モデルの10%以上の値下がりは見つからず。12/18 発売の2枚は前回記録済み）。スプレッドシートの変更提案なし（12/10 の Ryzen 9000 価格更新の提案はそのまま有効）。
