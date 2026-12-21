@@ -10,6 +10,26 @@ CSVの列は `index.html` の読み込み処理に合わせている:
 
 ---
 
+## 2026-12-21（月）
+
+**動きなし**（12/20〜12/21 にゲーム向けデスクトップCPU・GPUの新チップの発表・国内発売・発売日確定、人気モデルの相場の10%以上の値下がりは見つからず。1店舗だけの数量限定特価はあったが、すぐ売り切れて相場は動いていない）。スプレッドシートの変更提案なし（12/10 の Ryzen 9000 価格更新の提案は有効なまま。9800X3D の通販最安は提案値より少し上のまま）。
+
+### メモ（スプレッドシート対象外）
+- GPU 価格: GAZLOG の GPU 価格まとめが **2026-12-20 集計**に更新（在庫ありの最安）。12/19 集計からの変化は **RTX 5060 78,800円→74,980円（-4.8%、%はこちらで計算、パソコン工房）**だけ。横ばい: RTX 5050 72,800円、RTX 5060 Ti 8GB 89,800円、RTX 5060 Ti 16GB 143,800円（3日続く）、RTX 5070 147,800円、RTX 5070 Ti 234,800円、RTX 5080 319,800円、RTX 5090 1,299,980円、RX 9060 XT 8GB 74,800円、RX 9060 XT 16GB 89,980円、RX 9070 GRE 94,800円、RX 9070 125,800円、RX 9070 XT 149,800円。Arc B580 は在庫ありの価格が未確認のまま（直近記録 66,480円、12/6） https://gazlog.jp/entry/gpu-daily-charts/
+- 1店舗の限定特価: アプライド西福岡店が 12/20 に X で **ASUS PRIME Radeon RX 9060 XT 16GB を 39,800円**で告知、数時間で売り切れ（同時に出した ASRock RX 9070 XT の開封品も売り切れ、価格は記事に記載なし）。台湾 KOCPC（12/21）が店舗の X 投稿を引用。RX 9060 XT 16GB の通販最安 89,980円の半額以下（-55.8%、こちらで計算）だが、数量非公開の店頭限定で終了済み。シートの価格にはしない https://en.kocpc.com.tw/archives/29587 ／ 店舗の投稿 https://x.com/ap_nishifukuoka/status/2134453740006785109
+  - 海外でも話題（TweakTown・Digital Citizen 12/20）。Digital Citizen は店名を書いていない https://www.digitalcitizen.life/radeon-rx-9060-xt-16gb-drops-to-246-at-japanese-retailer-before-selling-out/
+- RTX 3070 Ti（再生産、国内未定）続報: GIGABYTE「RTX 3070 Ti GAMING OC 8G Rev. 2.0」がフランスの販売店に 12/17 から **707ユーロ（税込、記事換算で約12.3万円）**で掲載（在庫はまだなし）。ドイツの代理店の入荷予定は 12/28。GIGABYTE が米国・欧州のサイトにも載せたので日本発売の可能性は上がった、国内価格は 11〜12万円前後の見込み（RTX 5060 Ti 8GB の 12/20 最安 89,800円の約3割高）と記事は予想。フレーム生成非対応で 5060 Ti 8GB より選ぶ理由は薄いとも（GAZLOG 12/20） https://gazlog.jp/entry/rtx3070ti-comeback-listed-in-europe-at-707-euro/
+  - 国内で発売・価格・出典つきのスコアがそろったら GPU シートの追加候補（変わらず）
+- Radeon 値上げ: 「AIB は 12/20 ごろまで値上げしない」（12/15 記録）の期限が過ぎたが、12/21 時点で国内の値上げ実施の報道は見つからず。GAZLOG 12/20 集計でも RX 9000 は全モデル横ばい。1月の供給価格の再値上げ→国内は2月ごろ、という見方（12/17 記録）のまま https://www.nichepcgamer.com/archives/post-134904.html ／ https://gazlog.jp/entry/radeon-rx9000-price-up-again-from-january-2027/
+- うわさ（海外）: Nova Lake-S は eCLK のOCがコンピュートタイルに限られ、SoC のベースクロックはロックされるとの報道（TweakTown 12/20、本文未確認） https://www.tweaktown.com/news/archive/2026/12/index.html
+- ベンチ（海外）: Hardware Unboxed が RX 9070 XT で DLSS Ray Reconstruction（MOD 経由）を試し、FSR 4.1 の方が7割近く速いという結果（TweakTown 12/19 の見出し、本文未確認）。シートのスコア（Time Spy）とは別の話 https://www.tweaktown.com/news/archive/2026/12/index.html
+- エルミタージュ: 12/20 に Ryzen 5 5500F のレビュー（11/27 発売の既存品、記録済み）。12/19 に CPU 価格表を更新（12/18 調査、個別価格は取得できず）、AMD CPU＋対象マザーの同時購入特価。12/21 分は CPU・グラボの新製品なし（モニター、AM5 空冷クーラー、Z990 マザーの予告） https://hermitadm.gdm.or.jp/whats_new/ ／ https://www.gdm.or.jp/review/2026/1220/663684
+- 価格.com のグラボ新製品ニュースは 12/17（ASUS ROG RTX 5070 Ti、記録済み）が最新 https://news.kakaku.com/prdnews/cd=pc/ctcd=0550/
+- PC Watch は 12/19 分が最新（CPU・グラボの新製品記事なし）。12/21 20時から年末座談会の配信あり https://pc.watch.impress.co.jp/backno/top/index.html ／ https://pc.watch.impress.co.jp/docs/news/2165310.html
+- 確認できなかったもの: 価格.com の 9800X3D の最新価格・CPU 売れ筋ランキング（取得の許可が出ず）、AKIBA PC Hotline! の 12/19〜21 分（取得できたのは 12/15 時点の古い一覧のみ）、エルミタージュの CPU 価格表の中身、4Gamer の 12/19〜21 分、TweakTown の記事本文。次回の注目: 12月後半のCPU価格（AKIBA PC Hotline!）、9800X3D の値戻り、RX 9050 ロープロカードの 12/25 発売、RTX 3070 Ti の国内発売、Radeon の店頭価格、CES 2027（日本時間 1/6〜）
+
+---
+
 ## 2026-12-20（日）
 
 **動きなし**（12/19〜12/20 にゲーム向けデスクトップCPU・GPUの新チップの発表・国内発売・発売日確定、人気モデルの10%以上の値下がりは見つからず）。スプレッドシートの変更提案なし（12/10 の Ryzen 9000 価格更新の提案は有効。ただし下のとおり 9800X3D の通販最安は提案値より少し上に戻っている）。
