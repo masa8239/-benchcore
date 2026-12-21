@@ -1,0 +1,3 @@
+# scripts/build-part-pages.mjs がVercelのビルド時に生成する（gitには入れない）
+/cpu/
+/gpu/
