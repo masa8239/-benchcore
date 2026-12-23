@@ -10,6 +10,24 @@ CSVの列は `index.html` の読み込み処理に合わせている:
 
 ---
 
+## 2026-12-23（水）
+
+**動きなし**（12/22〜12/23 にゲーム向けデスクトップCPU・GPUの新チップの発表・国内発売・発売日確定、人気モデルの相場の10%以上の値下がりは見つからず。Ryzen 9 9950X の Amazon タイムセールはあるが期間限定の1店舗特価）。スプレッドシートの変更提案なし（12/10 の Ryzen 9000 価格更新の提案は有効なまま。RX 9070 の値上がりは下のとおり様子見を続ける）。
+
+### メモ（スプレッドシート対象外）
+- GPU 価格: GAZLOG の GPU 価格まとめは **2026-12-21 集計のまま**（12/23 朝の時点で更新なし）。値は 12/22 記録と同じ（RX 9070 152,799円、RX 9070 XT 149,800円 など） https://gazlog.jp/entry/gpu-daily-charts/
+  - RX 9070: 別の価格トラッカーの **12/22 更新**でも在庫あり最安は **143,280円**（ASUS Prime RX 9070 16GB OC、Amazon.co.jp）で、12/21 と同じ。14万円台が2日続いた。直近3か月の中央値は 128,081円（同ページ） https://gpuprix.com/japan/gpus/radeon-rx-9070
+  - GAZLOG の新しい集計が出て14万円台以上が続いていたら、GPU シートの `価格(円)` 更新を提案する（値はその日の GAZLOG の在庫あり最安）。RX 9070 XT より高い逆転状態も続いている
+- CPU 特価: **Ryzen 9 9950X が Amazon タイムセールで 87,983円**（税込、記事の通常価格 114,950円から23%オフ。12/21 配信、セール期間の記載なし）。12/10 の提案値 97,800円（アキバ店頭最安）より **-10.0%**（%はこちらで計算）。期間限定の1店舗特価なので提案値は変えない https://www.gdm.or.jp/pressrelease/2026/1221/666114
+- うわさ（報道ベース）: Nova Lake-S は Intel 18A の生産能力が足りず、デスクトップ向けのリーク済み7モデルと 4+8 構成の Compute Tile が TSMC N2P 製になり、18A-P はエントリーの 4+0 構成だけという報道（台湾・経済日報、リーカー Jaykihn 氏の一覧）。上位〜中位は品薄になりにくい一方、TSMC の値上げで安くはなりにくいと記事は見ている。発売日の記載なし（GAZLOG 12/22） https://gazlog.jp/entry/intel-nova-lake-tsmc-due-to-tight-fab-capacity/
+- エルミタージュ: 12/23 分は Jetson 用キャリアボード、ASUS ROG の 26.5型 OLED モニター、アイオーデータの HDD・NAS 値上げ（来月から）、MSI 年末年始感謝祭、BIWIN の CES 2027 向け SSD で、CPU・グラボ単体の新製品なし。特価情報は 12/19 取材が最新のまま https://www.gdm.or.jp/pressrelease_tag/ces2027 ／ https://www.gdm.or.jp/specialprice
+- AKIBA PC Hotline!: 12/22 分は福袋、ケース、ゲームパッド、中古品などで CPU・グラボの新製品なし。相場調査の最新は「12月前半のCPU価格」（12/10）のまま https://akiba-pc.watch.impress.co.jp/ ／ https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2163411.html
+- 4Gamer: 12/22 分は FFXIV 推奨PC（LEVEL∞、G-Master）など完成品PCだけ https://www.4gamer.net/hardware/
+- 価格.com のグラボ新製品ニュースは 12/17（ASUS ROG RTX 5070 Ti、記録済み）が最新のまま https://news.kakaku.com/prdnews/cd=pc/ctcd=0550/
+- 確認できなかったもの: PC Watch・ASCII の 12/22〜23 分（取れたのは古いキャッシュのみ）、価格.com の 9800X3D・9950X の最新価格。次回の注目: GAZLOG の新しい集計（RX 9070 の値段）、12月後半のCPU価格（AKIBA PC Hotline!）、RX 9050 ロープロカードの 12/25 発売、RTX 3070 Ti の国内発売（独代理店の入荷予定 12/28）、年末年始セール、CES 2027（日本時間 1/6〜）
+
+---
+
 ## 2026-12-22（火）
 
 **動きなし**（12/21〜12/22 にゲーム向けデスクトップCPU・GPUの新チップの発表・国内発売・発売日確定、人気モデルの10%以上の値下がりは見つからず。RX 9070 の最安が1日で2割上がったが、安い在庫が切れただけの可能性が高いので様子見）。スプレッドシートの変更提案なし（12/10 の Ryzen 9000 価格更新の提案は有効なまま）。
