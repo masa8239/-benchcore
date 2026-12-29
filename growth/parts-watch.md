@@ -10,6 +10,27 @@ CSVの列は `index.html` の読み込み処理に合わせている:
 
 ---
 
+## 2026-12-29（火）
+
+**動きなし**（新製品の発売・発売日確定なし、10%以上の値動きなし）。RX 9070 XT の最安は **159,800円（ドスパラ）のまま**で、12/23 以降はじめて前日と同じ値。ここ数日出たり消えたりしていた 134,979円は、**パソコン工房秋葉原の「1家族1点・12/31まで」の店頭特価**（GIGABYTE GAMING OC 16G、134,980円）の可能性が高い（ゲームPCの秘密基地の記事による。一次告知は未確認）。**シートの価格更新は引き続き保留**。年明けに特価が終わってから決めるのがよさそう（こちらの判断）。
+
+### 価格（GAZLOG、2026-12-28 集計、在庫ありの最安）
+- 前日の記録からの変化（%はこちらで計算）: RTX 5070 Ti 240,200円→237,800円（-1.0%、ツクモ）、RTX 5050 72,980円→74,800円（+2.5%、Joshin）。どれも10%未満
+- 横ばい: **RX 9070 XT 159,800円（ドスパラ）**、RTX 5060 79,800円、RTX 5060 Ti 8GB 89,800円、RTX 5060 Ti 16GB 143,800円、RTX 5070 147,800円、RTX 5080 319,800円、RTX 5090 1,298,000円、RX 9060 XT 8GB 74,800円、RX 9060 XT 16GB 96,800円（店がツクモ→Joshin）、RX 9070 GRE 95,800円、RX 9070 191,800円（GAZLOG は判定保留のまま）。Arc B580 は在庫ありの価格が未確認のまま
+- **出典**: GAZLOG https://gazlog.jp/entry/gpu-daily-charts/
+- RX 9070 XT の特価: パソコン工房秋葉原が GIGABYTE「GAMING OC 16G」を 12/31 まで 134,980円（税込、1家族1点、1店舗）で販売と 12/22 に告知、との記述 https://gamepc-zone.jp/bto-market-briefing-2026-12-week4/ 。GAZLOG に 12/23・12/25 に出た「134,979円・パソコン工房・GIGABYTE GAMING OC 16G」と製品・店が一致する（値は1円違い）
+- **スプレッドシート**: 提案なし
+
+### メモ（スプレッドシート対象外）
+- Radeon の値上げ観測: 中国の業界媒体 ChannelGate（12/18）が「AMD のカードメーカー各社は RX 9000 シリーズの12月の出荷価格の値上げを見送り、1月にもっと大きく上げる可能性」と報道（ゲームPCの秘密基地 12/27 経由。AMD・メーカーの公式発表ではなく、国内店頭への反映時期も不明） https://gamepc-zone.jp/bto-market-briefing-2026-12-week4/ 。参考: ドイツ（Geizhals、3DCenter 集計）では 11月→12月に Radeon 平均 +11.6%、GeForce +4.2% https://en.gamegpu.com/news/zhelezo/videokarty-amd-radeon-podorozhali-na-11-6-za-odin-mesyats-v-dekabre-2026-goda
+- CPU リーク: 英小売 LambdaTek に **Core Ultra 9 4970K BFC**（28コア、L3 144MB、PL1 125W、LGA 1954）が £557.99（税抜）／£669.59（税込）、**Core Ultra 7 4870K BFC**（24コア、L3 144MB）が £399.94（税抜）／£479.93（税込）で一時掲載、現在は削除。Intel の発表ではない。発売は 2027年2〜3月の予定とされる https://www.archyde.com/lambdatek-lists-intel-core-ultra-4970k-bfc-144mb-cache/
+- CES 2027（1/6〜9）: AMD は Zen 6 のモバイル向け「Medusa」の可能性、デスクトップの Olympic Ridge は COMPUTEX 2027 に延期と報道。Intel は Nova Lake-S などに触れる可能性があり、正式発表は2月下旬のベルリンのイベントという話も（TrendForce 12/28、VideoCardz・TechPowerUp の報道を引用） https://trendforce.com/news/2026/12/28/news-ces-2027-preview-nvidia-may-outline-server-rental-plans-amd-intel-cpu-updates-samsung-humanoid-debut
+- RTX 3070 Ti 再販: Gigabyte・MSI・Palit にそれぞれ約4万個の GPU を割り当て、3社で約12万台、うち約6割が中国向けという話（リーカー情報、記事自身が「完全に正確ではない」と注記）。Gigabyte・MSI の出荷は1月上旬。**日本で再販されるかはまだ不明**（ニッチなPCゲーマーの環境構築Z 12/28） https://www.nichepcgamer.com/archives/post-135207.html
+- エルミタージュ特価品（12/28 取材、ビックカメラ AKIBA）: MSI GeForce RTX 5060 Ti 8G VENTUS 2X OC PLUS 99,780円、GeForce RTX 5070 12G VENTUS 2X OC 164,280円（どちらも10%ポイント還元、在庫限り）。GAZLOG の最安（89,800円、147,800円）より高いので対象外 https://www.gdm.or.jp/specialprice/
+- 確認した範囲: GAZLOG、エルミタージュ（12/28〜29 のアキバ取材班はオーディオ・雑貨・営業時間など）、PC Watch（12/26〜28 に CPU・GPU 単体の記事なし）、4Gamer（12/26〜29 に CPU・GPU の記事なし）、ASCII（12/26〜29 は BTO PC のセール記事のみ）。AKIBA PC Hotline! のビデオカード欄は 12/26 のキャッシュまでしか取れず。次回の注目: パソコン工房の RX 9070 XT 特価が 12/31 に終わった後の最安、1月の Radeon 値上げ、初売り（1/1〜）、CES 2027（日本時間 1/6〜）
+
+---
+
 ## 2026-12-28（月）
 
 **動きなし**（新製品の発売・発売日確定なし、10%以上の値動きなし）。RX 9070 XT の最安は 149,980円→**159,800円（+6.5%、ドスパラ）**で、12/23 からの上下がまだ続いている。**シートの価格更新は引き続き保留**。
