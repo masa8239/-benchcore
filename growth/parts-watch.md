@@ -25,7 +25,7 @@ CSVの列は `index.html` の読み込み処理に合わせている:
   - サイト的には「RX 9070 XT を買うなら年末年始のセール中」という記事ネタになりそう（ただし値上げ幅はリーク情報の推定値と明記したほうがいい。こちらの判断）
 - **Intel Arc B580 の後継はなし**の見通し（GAZLOG 12/30、リーカー Jaykihn 氏の X 投稿が元。Intel の発表ではない）: Xe3P「Celestial」に続き、Xe4「Druid」でもゲーム向けデスクトップ GPU は出さない見込み。理由は利益率の問題、メモリ価格の高騰、供給制約など。2026年Q3 のデスクトップ GPU 出荷シェアは NVIDIA 約89%・AMD 約9%・Intel 約2%（Jon Peddie Research）。国内の B580 は 10月中旬に約49,800円だったが 12月にはほぼ在庫切れ、とも https://gazlog.jp/entry/intel-arc-b580-successor-not-planned-through-xe4/
   - シートに Arc B580 の行があるなら、在庫がほぼないので「入手困難」扱いを検討してもいいかも（こちらの判断。価格列は出典つきの在庫あり価格がないので触らない）
-- RTX 3070 Ti 再販: 中国では GALAX「RTX 3070 Ti FIRE」3,599元（JD、12/27 報道）、Gainward「追风 X3 OC」約3,648元。**日本の発売・取扱店は 12/28 時点で見つからず**（ゲーミングステーション、12/28 更新） https://gaming-st.com/gpu/rtx-3070-ti-china-return-japan-buy/
+- RTX 3070 Ti 再販: 中国では GALAX「RTX 3070 Ti FIRE」3,599元（JD、12/27 報道）、Gainward「追风 X3 OC」約3,648元。**日本の発売・取扱店は 12/28 時点で見つからず**（gaming-st.com の記事、12/28 更新） https://gaming-st.com/gpu/rtx-3070-ti-china-return-japan-buy/
 - 確認した範囲: GAZLOG（価格・GPU ニュース）、4Gamer（12/28〜30 はパストレーシング解説・PR・プレゼント企画のみ）、ASCII（12/28 は AI プロセッサー記事のみ）、価格.com のグラボ新製品ニュース（取れたのは 12/17 までのキャッシュ）。AKIBA PC Hotline! のビデオカード欄・エルミタージュは 12/26 以降の新しい分を取れず。次回の注目: パソコン工房の RX 9070 XT 特価（134,980円）が 12/31 に終わった後の最安、初売り（1/1〜）、1月の Radeon 値上げ、CES 2027（日本時間 1/6〜）
 
 ---
